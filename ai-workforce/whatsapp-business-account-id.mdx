@@ -1,13 +1,13 @@
 ---
-title: "Find your WhatsApp business account ID"
-description: "Meta does not write the WhatsApp business account ID on any page. It is in the address bar. Here is where to find it, and which ID goes in which Workser field."
-keywords: ["WhatsApp business account ID", "WABA ID", "find WhatsApp Business Account ID Meta", "selected_asset_id", "Messaging account ID"]
+title: "Find your WhatsApp Business Account ID"
+description: "Meta does not write the WhatsApp Business Account ID on any page. It is in the address bar. Here is where to find it, and which ID goes in which Workser field."
+keywords: ["WhatsApp Business Account ID", "WABA ID", "find WhatsApp Business Account ID Meta", "selected_asset_id", "Messaging account ID"]
 ---
 
-Workser asks for a **WhatsApp business account ID**. Meta shows it on no page with a label, so it is easy to paste the wrong number. This page shows where it really is.
+Workser asks for a **WhatsApp Business Account ID**. Meta shows it on no page with a label, so it is easy to paste the wrong number. This page shows where it really is.
 
 <Warning>
-  Do not use the **Messaging account ID** shown on the **API Setup** page. For some accounts, including Meta's free test account, it is a different number, and your access key cannot load it. Workser then says “WhatsApp does not show that ID to this token”.
+  Do not use the **Messaging account ID** shown on the **API Setup** page. For some accounts, including Meta's free test account, it is a different number, and your access token cannot load it. Workser then says “WhatsApp does not show that ID to this token”.
 </Warning>
 
 ## Find it in 4 steps
@@ -32,11 +32,11 @@ Workser asks for a **WhatsApp business account ID**. Meta shows it on no page wi
     https://business.facebook.com/latest/settings/whatsapp_business_presence/?business_id=…&selected_asset_id=2433316544083047&selected_asset_type=whatsapp-business-account
     ```
 
-    The long number after **`selected_asset_id=`** is your WhatsApp business account ID. In this example it is `2433316544083047`. The page also says `selected_asset_type=whatsapp-business-account`, which confirms it is the right kind of ID.
+    The long number after **`selected_asset_id=`** is your WhatsApp Business Account ID. In this example it is `2433316544083047`. The page also says `selected_asset_type=whatsapp-business-account`, which confirms it is the right kind of ID.
   </Step>
 
   <Step title="Paste it into Workser">
-    Copy that number into **WhatsApp business account ID** in the Connect form.
+    Copy that number into **WhatsApp Business Account ID** in the Connect form.
   </Step>
 </Steps>
 
@@ -56,7 +56,7 @@ You can see the two records side by side. In Business Settings, open **Accounts 
 
 ## Find the phone number ID in WhatsApp Manager
 
-If you cannot find the **Phone Number ID** on API Setup, WhatsApp Manager shows it right under your number. Open **WhatsApp Manager** from your Meta business tools, then **Account tools → Phone numbers**, and click your number. The **Phone number ID** is the line under its name.
+If you cannot find the **Phone number ID** on API Setup, WhatsApp Manager shows it right under your number. Open **WhatsApp Manager** from your Meta business tools, then **Account tools → Phone numbers**, and click your number. The **Phone number ID** is the line under its name.
 
 <Frame>
   <img src="/images/whatsapp-meta/f-phone-number-id.png" alt="WhatsApp Manager, Phone numbers: the Phone number ID shown under the number" />
@@ -66,11 +66,11 @@ If you cannot find the **Phone Number ID** on API Setup, WhatsApp Manager shows 
 
 | Workser field | Where to find it | Example |
 |---|---|---|
-| **Meta app ID** | developers.facebook.com → your app → **App settings → Basic** | `1493877816174751` |
-| **Meta app secret** | the same page, press **Show** | |
-| **Access key** | [Get your WhatsApp access key from Meta](/ai-workforce/whatsapp-meta-access-key) | `EAAV…` |
-| **WhatsApp number ID** | your app → **Use cases → Customize → API Setup** → **Step 1. Try it out**, the **Phone Number ID** under your number, or **WhatsApp Manager → Phone numbers** (see above) | `1516866144835933` |
-| **WhatsApp business account ID** | the address bar, as above (`selected_asset_id=`) | `2433316544083047` |
+| **App ID** | developers.facebook.com → your app → **App settings → Basic** | `1493877816174751` |
+| **App secret** | the same page, press **Show** | |
+| **Access token** | [Get your WhatsApp access token from Meta](/ai-workforce/whatsapp-meta-access-key) | `EAAV…` |
+| **Phone number ID** | your app → **Use cases → Customize → API Setup** → **Step 1. Try it out**, the **Phone number ID** under your number, or **WhatsApp Manager → Phone numbers** (see above) | `1516866144835933` |
+| **WhatsApp Business Account ID** | the address bar, as above (`selected_asset_id=`) | `2433316544083047` |
 
 The **system user ID** (the number under the system user's name) and the **Messaging account ID** are not used in Workser.
 
