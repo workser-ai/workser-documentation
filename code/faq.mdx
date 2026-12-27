@@ -1,51 +1,209 @@
 ---
-title: "FAQ & troubleshooting"
-description: "Getting started, choosing agents, understanding cost and solving common Workser Code problems."
+title: "Workser desktop and Workser Code FAQ"
+sidebarTitle: "FAQ and troubleshooting"
+description: "Answers about Workser desktop and Workser Code: cost, supported AI agents, Mac and Windows, privacy, offline work, approvals, plus fixes for common errors."
+keywords: ["Workser FAQ", "Workser desktop FAQ", "Workser Code FAQ", "is Workser free", "Workser Windows", "Claude Code Workser", "Workser troubleshooting"]
+structuredData:
+  "@type": FAQPage
+  mainEntity:
+    - "@type": Question
+      name: "What is Workser desktop?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "The Workser app for your computer. It runs AI agents as one team for marketing, software, documents and customer work, using your own agents such as Claude Code or Codex as well as Workser's AI agents."
+    - "@type": Question
+      name: "What is Workser Code?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "The part of your AI workforce that plans, builds, tests, publishes and maintains your business apps, with the database, sign-in, files and hosting set up for you."
+    - "@type": Question
+      name: "Do I need to know how to code?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "No. Describe the work in plain language and review it in Preview. You decide the business rules and try the important flows."
+    - "@type": Question
+      name: "Which computers are supported?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "Macs with Apple silicon, and Windows as a beta. On Windows most of Workser works as it does on a Mac, and Windows shows a warning once the first time you install it."
+    - "@type": Question
+      name: "Which AI agents can I use?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "Claude Code, Codex, OpenCode, Grok Build (formerly Cursor), GitHub Copilot, Antigravity, Kimi Code and eight more, plus the built-in Workser Code agent. Each of your own agents uses its own provider account and limits."
+    - "@type": Question
+      name: "What if I do not have an AI subscription?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "Use the built-in Workser Code agent, which runs on Workser credits, or configure OpenCode with a model available through your provider."
+    - "@type": Question
+      name: "Can I use different agents for different roles?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "Yes. Assign a supported agent and model to each role, with instructions, skills, tools and references. The thirteen roles are grouped into Plan and design, Build, and Test, launch and improve."
+    - "@type": Question
+      name: "Can using my own AI agents here get my account banned?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "Workser is built to stay within each provider's terms. It runs your own agent, unchanged, signed in by you, and only for things you ask yourself. It never reads or shares your sign-in, and your teammates, Automations and customers use Workser's AI agents instead of your plan. We re-read each provider's terms before every release."
+    - "@type": Question
+      name: "Is Workser desktop free?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "Yes. The app is free, and Workser charges nothing for what your own AI agents do on your computer, for work too. They run on your own AI plans or API keys; provider charges may still apply."
+    - "@type": Question
+      name: "What do I pay for?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "Only Workser's cloud work and generation tools such as image, video and voice, paid in credits. Your first workspace starts with 50 credits, once, with no card. On a paid plan, hosting past the free base goes on your monthly invoice. Bought credits never expire and start at 300 for $3."
+    - "@type": Question
+      name: "What does a plan add?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "Spark ($10 a month) adds a choice of standard AI models, 3 Automations that run up to every hour, customer replies on Telegram, LINE and WhatsApp, and your own domain. Starter ($40 a month, up to 2 people) adds 200 Automations, 8 tasks at once, premium AI models, and a work email and social account. Team ($20 per person a month, 3 people minimum) adds people working together. Every plan has a 7-day money-back guarantee: your plan price back, minus credits you used."
+    - "@type": Question
+      name: "How are built-in agent credits charged?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "Each model call is charged in credits the moment it finishes, from the units the provider returns. 100 credits = $1. A live meter shows the credits a job uses as it runs, and a job that fails pays only for what ran."
+    - "@type": Question
+      name: "Which plans include a custom domain?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "Spark includes 1 custom domain. Starter and Team include 2 per project. You buy the domain separately and set up its DNS."
+    - "@type": Question
+      name: "What happens when an app uses more than the free hosting base?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "Hosting past the free base goes on your monthly invoice, never your credits: $2 per GB a month of database storage, $0.40 per database compute hour, $0.10 per GB a month of files, $0.60 per GB of transfer and $1 per 1,000 workflow runs. Your apps keep running."
+    - "@type": Question
+      name: "Does my work leave my computer?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "Your files stay on your computer. Your own AI agents talk to their providers the way they always do, and the built-in agent uses Workser-managed model access. Workser's cloud gets a job only when you give it one; shared project records, sync and publishing use Workser's cloud."
+    - "@type": Question
+      name: "Does it keep working when my computer is off?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "Published apps run on Workser hosting around the clock, and Workser's cloud AI agents keep working on Automations and customer chats. Work your own agents do on your computer continues when the computer and the agent are available again."
+    - "@type": Question
+      name: "Which actions need my approval?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "Taking live payments, deleting a database or file storage, refunds and payments of $50 or more wait for you. An AI agent can publish an app once its preview works, and tells you when it does."
+    - "@type": Question
+      name: "How do I review or undo work on my computer?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "Review the job's changes, and restore the saved copy for work done in a checkpointed folder. Moving money and deleting a database always wait for your approval."
+    - "@type": Question
+      name: "Can I use it from my phone?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "Workser desktop runs on your computer. Workser's AI workforce also works from any phone browser at workser.ai, and your AI agents reply to customers on LINE, WhatsApp and Telegram."
+    - "@type": Question
+      name: "What does Workser add to a coding agent?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "Roles, project channels, goals, tasks, documents, decisions, handovers, checks and managed deployment. The same project context helps you continue after the first release."
+    - "@type": Question
+      name: "Can agents use my apps, and can my software use them too?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "Yes. Agents can use authorized connections while developing or maintaining a project. Your software can call the same available actions from its backend using the SDK. Your app must enforce its own end-user permissions."
+    - "@type": Question
+      name: "What happens before an app goes live?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "The AI agent builds a preview, checks that it works, then publishes it and tells you. To look before anything goes live, say \"Show me the preview and wait\" in your task. Successful checks do not guarantee every business rule is correct."
+    - "@type": Question
+      name: "Can it build a mobile app?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "Yes. Preview on a device and use the available distribution routes. Store submission is currently disabled in the desktop release."
+    - "@type": Question
+      name: "Is Agent Cloud a hosted Codex or Claude subscription?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "No. Agent Cloud is a beta hosted runtime for agents inside your product. Each agent has a published configuration, selected models and bounded access to tools, connections and workflows. Your local coding-agent subscription does not pay for its hosted runs."
+    - "@type": Question
+      name: "How does Workser Code relate to the AI workforce?"
+      acceptedAnswer:
+        "@type": Answer
+        text: "Workser Code is one of the AI agents in your AI workforce, the one that builds and runs software. The others handle marketing, customers, documents and operations, on the web and on your computer, under the same account."
 ---
 
-## Before you download
+**Workser desktop is a free app for Mac and Windows (beta) that runs your AI workforce, including AI agents you already use, on your own computer. Workser Code is the part of that workforce that builds and runs your apps.** These answers cover cost, supported agents, privacy, offline work and approvals, then fixes for common errors.
+
+## Getting started
 
 <AccordionGroup>
+  <Accordion title="What is Workser desktop?">
+    The Workser app for your computer. It runs AI agents as one team for marketing, software, documents and customer work, using your own agents such as Claude Code or Codex as well as Workser's AI agents. [Install and set up](/workser-desktop/install-setup).
+  </Accordion>
   <Accordion title="What is Workser Code?">
-    A desktop workspace where coding agents work as one team to plan, build, test, publish and maintain software. Workser adds shared project context and managed cloud services.
+    The part of your AI workforce that plans, builds, tests, publishes and maintains your business apps, with the database, sign-in, files and hosting set up for you. [What is Workser Code](/code/overview).
   </Accordion>
   <Accordion title="Do I need to know how to code?">
-    You can describe the work in plain language and review it in Preview. You still need to explain business rules, test important flows and decide what is ready. Complex or sensitive software may need a developer's review.
-  </Accordion>
-  <Accordion title="Which agents can I use?">
-    Claude Code, Codex, Cursor Agent, GitHub Copilot and OpenCode, plus the built-in Workser Code agent. Each external CLI uses its own provider account and limits. [Connect your agent](/code/connect-your-agent).
-  </Accordion>
-  <Accordion title="What if I do not have an AI subscription?">
-    Use the built-in Workser Code agent with credits for paid models, or configure OpenCode with a model available through your provider. A free OpenCode model depends on provider availability.
-  </Accordion>
-  <Accordion title="Can I use different agents for different roles?">
-    Yes. Assign a supported agent and model to each role, with instructions, skills, tools and references. The thirteen roles are grouped into Plan & design, Build, and Test, launch & improve. [The AI team](/code/roles).
+    No. Describe the work in plain language and review it in Preview. You decide the business rules and try the important flows.
   </Accordion>
   <Accordion title="Which computers are supported?">
-    The current public download is for Macs with Apple silicon. Windows is on the waitlist. See [Install & setup](/workser-desktop/install-setup).
+    Macs with Apple silicon, and Windows as a beta. On Windows most of Workser works as it does on a Mac, and Windows shows a warning once the first time you install it. [Install and set up](/workser-desktop/install-setup).
+  </Accordion>
+  <Accordion title="Which AI agents can I use?">
+    Claude Code, Codex, OpenCode, Grok Build (formerly Cursor), GitHub Copilot, Antigravity, Kimi Code and eight more, plus the built-in Workser Code agent. Each of your own agents uses its own provider account and limits. [See the full list](/workser-desktop/own-ai-agents#which-ai-agents-can-i-connect).
+  </Accordion>
+  <Accordion title="What if I do not have an AI subscription?">
+    Use the built-in Workser Code agent, which runs on Workser credits, or configure OpenCode with a model available through your provider.
+  </Accordion>
+  <Accordion title="Can I use different agents for different roles?">
+    Yes. Assign a supported agent and model to each role, with instructions, skills, tools and references. The thirteen roles are grouped into Plan and design, Build, and Test, launch and improve. [The AI team](/code/roles).
+  </Accordion>
+  <Accordion title="Can using my own AI agents here get my account banned?">
+    Workser is built to stay within each provider's terms. It runs your own agent, unchanged, signed in by you, and only for things you ask yourself. It never reads or shares your sign-in, and your teammates, Automations and customers use Workser's AI agents instead of your plan. We re-read each provider's terms before every release. [Your own AI agents and provider terms](/workser-desktop/own-ai-agents).
   </Accordion>
 </AccordionGroup>
 
-## Plans and usage
+## Cost and plans
 
 <AccordionGroup>
-  <Accordion title="What am I paying for?">
-    The desktop app is free to download. Workser plans start at $20/month. Connected coding agents use their provider accounts; the built-in agent uses Workser credits. Cloud overage and other hosted services can add usage charges. [Full pricing guide](/code/pricing).
+  <Accordion title="Is Workser desktop free?">
+    Yes. The app is free, and Workser charges nothing for what your own AI agents do on your computer, for work too. They run on your own AI plans or API keys; provider charges may still apply.
   </Accordion>
-  <Accordion title="Do I need a card for the trial?">
-    Plans are paid from the start. Each includes monthly credits and a 7-day money-back guarantee: your plan price back, minus credits you used.
+  <Accordion title="What do I pay for?">
+    Only Workser's cloud work and generation tools such as image, video and voice, paid in credits. Your first workspace starts with 50 credits, once, with no card. On a paid plan, hosting past the free base goes on your monthly invoice. Bought credits never expire and start at 300 for $3. [Plans, credits and cloud usage](/code/pricing).
   </Accordion>
-  <Accordion title="How are built-in agent credits calculated?">
-    Actual reported model cost plus 15%, converted at 100 credits per dollar and rounded at settlement. A $1 model cost uses 115 credits. It is not a fixed per-step fee or a weekly allowance.
+  <Accordion title="What does a plan add?">
+    Spark ($10 a month) adds a choice of standard AI models, 3 Automations that run up to every hour, customer replies on Telegram, LINE and WhatsApp, and your own domain. Starter ($40 a month, up to 2 people) adds 200 Automations, 8 tasks at once, premium AI models, and a work email and social account. Team ($20 per person a month, 3 people minimum) adds people working together. Every plan has a 7-day money-back guarantee: your plan price back, minus credits you used. [workser.ai/pricing](https://workser.ai/pricing).
+  </Accordion>
+  <Accordion title="How are built-in agent credits charged?">
+    Each model call is charged in credits the moment it finishes, from the units the provider returns. 100 credits = $1. A live meter shows the credits a job uses as it runs, and a job that fails pays only for what ran.
   </Accordion>
   <Accordion title="Which plans include a custom domain?">
-    Starter includes 2 custom domains per project, Team 2 and Pro unlimited. You purchase the domain separately and configure DNS. [Cloud allowances](/code/pricing#compare-plans).
+    Spark includes 1 custom domain. Starter and Team include 2 per project. You buy the domain separately and set up its DNS. [Compare plans](/code/pricing#compare-plans).
   </Accordion>
-  <Accordion title="What happens above the cloud allowance?">
-    Published rates are $1.25/GB for database storage, $0.15/GB for files and $0.50/GB for egress. Automatic overage depends on the meters enabled for your organization. Project, app and team member limits require an upgrade. [Cloud overage](/code/pricing#cloud-overage).
+  <Accordion title="What happens when an app uses more than the free hosting base?">
+    Hosting past the free base goes on your monthly invoice, never your credits: $2 per GB a month of database storage, $0.40 per database compute hour, $0.10 per GB a month of files, $0.60 per GB of transfer and $1 per 1,000 workflow runs. Your apps keep running. [Cloud overage](/code/pricing#cloud-overage).
   </Accordion>
-  <Accordion title="Does it keep working when I close my Mac?">
-    Published software runs on its hosting. Agent Cloud runs hosted product agents. Local coding agents need your Mac and required tools running to continue development.
+</AccordionGroup>
+
+## Privacy, offline work and approvals
+
+<AccordionGroup>
+  <Accordion title="Does my work leave my computer?">
+    Your files stay on your computer. Your own AI agents talk to their providers the way they always do, and the built-in agent uses Workser-managed model access. Workser's cloud gets a job only when you give it one; shared project records, sync and publishing use Workser's cloud. [Security and approvals](/code/security-and-approvals).
+  </Accordion>
+  <Accordion title="Does it keep working when my computer is off?">
+    Published apps run on Workser hosting around the clock, and Workser's cloud AI agents keep working on Automations and customer chats. Work your own agents do on your computer continues when the computer and the agent are available again.
+  </Accordion>
+  <Accordion title="Which actions need my approval?">
+    Taking live payments, deleting a database or file storage, refunds and payments of $50 or more wait for you. An AI agent can publish an app once its preview works, and tells you when it does. [Security and approvals](/code/security-and-approvals).
+  </Accordion>
+  <Accordion title="How do I review or undo work on my computer?">
+    Review the job's changes, and restore the saved copy for work done in a checkpointed folder. Moving money and deleting a database always wait for your approval.
+  </Accordion>
+  <Accordion title="Can I use it from my phone?">
+    Workser desktop runs on your computer. Workser's AI workforce also works from any phone browser at [workser.ai](https://workser.ai), and your AI agents reply to customers on LINE, WhatsApp and Telegram.
   </Accordion>
 </AccordionGroup>
 
@@ -56,13 +214,10 @@ description: "Getting started, choosing agents, understanding cost and solving c
     Roles, project channels, goals, tasks, documents, decisions, handovers, checks and managed deployment. The same project context helps you continue after the first release.
   </Accordion>
   <Accordion title="Can agents use my apps, and can my software use them too?">
-    Yes. Agents can use authorized connections while developing or maintaining a project. Your software can call the same available actions from its backend using the SDK. Your app must enforce its own end-user permissions. [App connections](/code/connectors).
-  </Accordion>
-  <Accordion title="Does all my code stay on my machine?">
-    No blanket local-only promise applies. A connected agent sends model requests to its provider; the built-in agent uses Workser-managed model access. Shared project records, sync and deployment also use cloud services. [Security & approvals](/code/security-and-approvals).
+    Yes. Agents can use authorized connections while developing or maintaining a project. Your software can call the same available actions from its backend using the SDK. Your app must enforce its own end-user permissions. [Connectors](/code/connectors).
   </Accordion>
   <Accordion title="What happens before an app goes live?">
-    Try the preview, inspect check evidence and approve the production release. Successful checks do not guarantee every business rule is correct. [Preview & publish](/code/preview-and-publish).
+    The AI agent builds a preview, checks that it works, then publishes it and tells you. To look before anything goes live, say "Show me the preview and wait" in your task. Successful checks do not guarantee every business rule is correct. [Preview & publish](/code/preview-and-publish).
   </Accordion>
   <Accordion title="Can it build a mobile app?">
     Yes. Preview on a device and use the available distribution routes. Store submission is currently disabled in the desktop release. [Mobile apps](/code/mobile-apps).
@@ -70,8 +225,8 @@ description: "Getting started, choosing agents, understanding cost and solving c
   <Accordion title="Is Agent Cloud a hosted Codex or Claude subscription?">
     No. Agent Cloud is a beta hosted runtime for agents inside your product. Each agent has a published configuration, selected models and bounded access to tools, connections and workflows. Your local coding-agent subscription does not pay for its hosted runs. [Agent Cloud](/code/agent-cloud).
   </Accordion>
-  <Accordion title="How does this relate to the AI workforce and Computer Use?">
-    The [AI workforce](/ai-workforce/overview) is the team of AI agents that runs the rest of your business on the web. Computer Use is a separate desktop capability for screen and input tasks. They share your Workser account, but their execution and usage rules differ.
+  <Accordion title="How does Workser Code relate to the AI workforce?">
+    Workser Code is one of the AI agents in your [AI workforce](/ai-workforce/overview), the one that builds and runs software. The others handle marketing, customers, documents and operations, on the web and on your computer, under the same account.
   </Accordion>
 </AccordionGroup>
 
@@ -83,7 +238,7 @@ description: "Getting started, choosing agents, understanding cost and solving c
 
     So an agent that's installed but not signed in won't appear as connectable. Run its own login command (`claude /login`, `codex login`, …) in a terminal, then re-check in Workser Code.
 
-    Also confirm you're using the CLI, not just the desktop app of the same name — Cursor's CLI binary, for instance, is `cursor-agent`, not `cursor`.
+    Also confirm you're using the CLI, not just the desktop app of the same name — Grok Build's binary, for instance, is `cursor-agent`, not `cursor`.
   </Accordion>
   <Accordion title="`not_connected` (exit 4)" icon="plug-circle-xmark">
     The CLI can't find the Workser Code daemon. Open Workser Desktop. If you're running standalone or in CI, run `workser login` instead, then `workser doctor` to see what endpoint resolved.
@@ -120,7 +275,7 @@ description: "Getting started, choosing agents, understanding cost and solving c
 ## Still stuck?
 
 <CardGroup cols={2}>
-  <Card title="Install & setup" icon="download" href="/workser-desktop/install-setup">
+  <Card title="Install and set up" icon="download" href="/workser-desktop/install-setup">
     Installer, permissions and first-run troubleshooting.
   </Card>
   <Card title="Talk to us" icon="envelope" href="mailto:support@workser.ai">

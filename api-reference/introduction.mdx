@@ -1,7 +1,11 @@
 ---
-title: "API introduction"
-description: "Choose the Workser API, CLI or runtime SDK for the job you are building."
+title: "Workser API, CLI and SDK: which to use"
+sidebarTitle: "API introduction"
+description: "Choose the right Workser interface: the Project, Task and Publish APIs, the workser CLI, the @workser/app SDK, or the public plans and AI agents JSON."
+keywords: ["Workser API", "Workser REST API", "Workser CLI", "Workser SDK", "public plans API", "Workser OpenAPI"]
 ---
+
+**Workser has three programmatic interfaces: REST APIs for projects, tasks and publishing, the `workser` CLI for building and operating apps, and the `@workser/app` SDK for code inside the apps you build.** It also publishes read-only JSON of its plans and AI agents that anyone can read without an account.
 
 Workser exposes project, task and publishing APIs for the existing web platform. Workser Code also provides a local CLI for development operations and a server-side SDK for the software you build.
 
@@ -14,6 +18,17 @@ Workser exposes project, task and publishing APIs for the existing web platform.
 | Publish API | Publishing and inspecting web-platform deployments |
 
 The endpoint pages in this reference describe the web-platform API. Do not treat a legacy Task API request as the contract for a Workser Code team task or Agent Cloud run. Follow the relevant endpoint schema and credential scopes.
+
+## Public facts API
+
+Read-only, no account needed, cached for an hour and open to any origin. Described in [workser.ai/openapi.json](https://workser.ai/openapi.json).
+
+| Endpoint | Returns |
+| --- | --- |
+| [`GET https://workser.ai/api/public/plans`](https://workser.ai/api/public/plans) | Every public plan with its price, monthly credits, limits and add-ons |
+| [`GET https://workser.ai/api/public/agents`](https://workser.ai/api/public/agents) | The ready-made AI agent roles and teams, with example jobs |
+
+## Credentials
 
 Keep project credentials on your server. Authenticate and authorize your own app users before making a scoped Workser call on their behalf.
 

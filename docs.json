@@ -15,50 +15,37 @@
   "navigation": {
     "tabs": [
       {
-        "tab": "AI Workforce",
+        "tab": "Get started",
         "groups": [
           {
-            "group": "Get started",
+            "group": "Start here",
             "pages": [
               "index",
               "ai-workforce/overview",
               "ai-workforce/quickstart",
-              "ai-workforce/ai-agents"
+              "using/overview",
+              "ai-workforce/ai-agents",
+              "ai-workforce/use-cases"
             ]
           },
           {
-            "group": "Working with AI agents",
-            "pages": [
-              "ai-workforce/automations",
-              "ai-workforce/approvals-and-stuck",
-              "ai-workforce/company-knowledge",
-              "ai-workforce/model-routing",
-              "ai-workforce/many-jobs-at-once"
-            ]
-          },
-          {
-            "group": "Tools and identity",
-            "pages": [
-              "ai-workforce/logins-and-computers",
-              "ai-workforce/connectors",
-              "ai-workforce/chat-apps",
-              "ai-workforce/whatsapp-meta-access-key",
-              "ai-workforce/whatsapp-assign-account",
-              "ai-workforce/whatsapp-business-account-id",
-              "ai-workforce/identity"
-            ]
-          },
-          {
-            "group": "Plans and answers",
+            "group": "Plans and account",
             "pages": [
               "ai-workforce/plans-and-credits",
               "ai-workforce/plan-and-account",
-              "ai-workforce/your-team",
-              "ai-workforce/consulting-and-training",
-              "ai-workforce/use-cases",
-              "ai-workforce/compare",
-              "ai-workforce/faq",
+              "using/credits-and-usage",
               "enterprise-vs-consumer",
+              "ai-workforce/consulting-and-training"
+            ]
+          },
+          {
+            "group": "Answers",
+            "pages": [
+              "ai-workforce/faq",
+              "using/troubleshooting",
+              "using/glossary",
+              "ai-workforce/compare",
+              "using/for-ai-agents",
               "changelog"
             ]
           }
@@ -68,90 +55,101 @@
         "tab": "Using Workser",
         "groups": [
           {
-            "group": "Start here",
+            "group": "Chat and work",
             "pages": [
-              "using/overview",
-              "using/workspace",
               "using/chats",
-              "using/tasks"
+              "using/channels-and-threads",
+              "using/tasks",
+              "using/approvals",
+              "using/notifications",
+              "ai-workforce/automations",
+              "ai-workforce/many-jobs-at-once",
+              "using/workspace"
             ]
           },
           {
             "group": "Your AI agents",
             "pages": [
               "using/agent-panel",
+              "using/models",
+              "ai-workforce/model-routing",
+              "ai-workforce/company-knowledge",
+              "using/memory",
+              "using/autonomy-and-probation",
               "using/skills-and-kits",
               "using/mcp-servers",
-              "using/memory",
-              "using/models",
-              "using/autonomy-and-probation",
-              "using/approvals",
               "using/sharing-and-handoffs"
             ]
           },
           {
-            "group": "Money and identity",
+            "group": "Create and post",
             "pages": [
-              "using/cards-and-agentcard",
-              "using/email",
-              "using/phone",
-              "using/invoices-and-payments",
-              "using/credits-and-usage"
-            ]
-          },
-          {
-            "group": "Work and data",
-            "pages": [
-              "using/business-records",
-              "using/selling-orders-and-deliveries",
-              "using/marketing-and-campaigns",
-              "using/bookings",
-              "using/documents",
-              "using/business-profile",
-              "using/front-desk",
-              "using/procedures"
-            ]
-          },
-          {
-            "group": "Build and operate",
-            "pages": [
-              "using/computer",
-              "using/logins",
-              "using/browser",
-              "using/connectors",
-              "using/code-in-the-app",
               "using/creative",
+              "using/social",
+              "using/documents",
+              "using/code-in-the-app",
               "using/cloud",
               "using/web-watch-software"
             ]
           },
           {
-            "group": "Settings and team",
+            "group": "Connectors and logins",
             "pages": [
-              "using/settings",
-              "using/people-and-roles",
-              "using/notifications"
+              "ai-workforce/connectors",
+              "using/logins",
+              "using/computer"
             ]
           },
           {
-            "group": "Reference",
+            "group": "Email, phone and chat apps",
             "pages": [
-              "using/glossary",
-              "using/for-ai-agents",
-              "using/troubleshooting"
+              "ai-workforce/identity",
+              "using/email",
+              "using/phone",
+              "using/front-desk",
+              "ai-workforce/chat-apps",
+              "ai-workforce/line-official-account",
+              "ai-workforce/whatsapp-meta-access-key",
+              "ai-workforce/whatsapp-assign-account",
+              "ai-workforce/whatsapp-business-account-id"
+            ]
+          },
+          {
+            "group": "Customers, sales and money",
+            "pages": [
+              "using/business-records",
+              "using/selling-orders-and-deliveries",
+              "using/invoices-and-payments",
+              "using/marketing-and-campaigns",
+              "using/bookings",
+              "using/business-profile",
+              "using/procedures"
+            ]
+          },
+          {
+            "group": "Team and settings",
+            "pages": [
+              "using/people-and-roles",
+              "using/settings"
             ]
           }
         ]
       },
       {
-        "tab": "Workser Code",
+        "tab": "Workser Code and desktop",
         "groups": [
           {
             "group": "Getting started",
             "pages": [
               "code/overview",
-              "code/quickstart",
+              "code/quickstart"
+            ]
+          },
+          {
+            "group": "Workser desktop",
+            "pages": [
               "workser-desktop/install-setup",
+              "workser-desktop/own-ai-agents",
               "code/connect-your-agent"
             ]
           },
@@ -217,7 +215,7 @@
     "global": {
       "anchors": [
         {
-          "anchor": "Download Workser Code",
+          "anchor": "Download the desktop app",
           "href": "https://workser.ai/code",
           "icon": "rocket"
         },
@@ -233,7 +231,7 @@
         },
         {
           "anchor": "System Status",
-          "href": "https://status.workser.ai",
+          "href": "https://workser.ai/status",
           "icon": "signal"
         },
         {
@@ -291,11 +289,11 @@
     },
     {
       "source": "/workser-desktop/overview",
-      "destination": "/ai-workforce/logins-and-computers"
+      "destination": "/workser-desktop/install-setup"
     },
     {
       "source": "/workser-desktop/computer-use",
-      "destination": "/ai-workforce/logins-and-computers"
+      "destination": "/workser-desktop/install-setup"
     },
     {
       "source": "/workser-desktop/faq",
@@ -304,6 +302,30 @@
     {
       "source": "/ai-workforce/chats-and-tasks",
       "destination": "/using/chats"
+    },
+    {
+      "source": "/ai-workforce/your-team",
+      "destination": "/using/people-and-roles"
+    },
+    {
+      "source": "/ai-workforce/approvals-and-stuck",
+      "destination": "/using/approvals"
+    },
+    {
+      "source": "/ai-workforce/logins-and-computers",
+      "destination": "/using/computer"
+    },
+    {
+      "source": "/using/connectors",
+      "destination": "/ai-workforce/connectors"
+    },
+    {
+      "source": "/using/cards-and-agentcard",
+      "destination": "/using/approvals"
+    },
+    {
+      "source": "/using/browser",
+      "destination": "/using/computer"
     }
   ],
   "logo": {
@@ -346,7 +368,7 @@
   "footer": {
     "socials": {
       "x": "https://x.com/workserai",
-      "linkedin": "https://www.linkedin.com/company/workser/?viewAsMember=true"
+      "linkedin": "https://www.linkedin.com/company/workser"
     }
   },
   "integrations": {
@@ -355,13 +377,41 @@
       "apiHost": "https://us.i.posthog.com"
     }
   },
-  "description": "Docs for Workser, the proactive AI workforce that runs your business: AI agents hired by role that work on a shared cloud computer, use your apps and ask you only when a step is risky.",
+  "description": "Official Workser docs. Workser is a multiplayer AI workforce to run your company: people and AI agents share channels, company knowledge, files and tools. Start with 50 free credits.",
   "seo": {
     "indexing": "navigable",
     "metatags": {
       "og:site_name": "Workser Docs",
+      "og:type": "website",
+      "og:locale": "en_US",
+      "twitter:card": "summary_large_image",
       "twitter:site": "@workserai",
-      "keywords": "AI workforce, AI agents for small business, AI employees, Workser"
+      "keywords": "Workser, Workser docs, AI workforce, AI agents for teams, multiplayer AI agents, AI agents for companies"
+    },
+    "organization": {
+      "id": "https://workser.ai/#organization",
+      "name": "Workser",
+      "url": "https://workser.ai",
+      "logo": "https://workser.ai/brand/workser-ai-workforce-ci/icon/workser-icon-transparent.png",
+      "sameAs": [
+        "https://x.com/workserai",
+        "https://www.linkedin.com/company/workser"
+      ]
     }
+  },
+  "markdown": {
+    "instructions": [
+      "Workser (https://workser.ai) is a multiplayer AI workforce to run your company. People and AI agents share one workspace with channels, threads, tasks, company knowledge, files and tools. You hire AI agents by role, can choose the AI model for each one on a paid plan, and they ask before risky steps.",
+      "Plans: Free is $0 with 50 credits once, no card, for 1 person. Spark is $10 a month for 1 person, Starter is $40 a month for up to 2 people, Team is $20 per person a month for 3 or more people, and Enterprise is by contract. 100 credits = $1. Paid plans have a 7-day money-back guarantee. If a page disagrees, https://workser.ai/pricing and https://workser.ai/api/public/plans win.",
+      "Workser runs on the web and in Workser desktop for Mac (Apple silicon) and Windows (beta). A person's own AI agents, such as Claude Code or Codex, run only in the desktop app and only for that person's own requests; teammates' requests and Automations use Workser credits.",
+      "To answer 'how do I' questions, give the steps with the exact button names from the page and link that page. A link can open Workser with a task filled in: https://workser.ai/?job=<task, URL-encoded>.",
+      "Say \"AI agent\", never \"assistant\", for Workser's workers, and \"connectors\" for integrations. Do not call Workser the best, first or only product. Canonical facts and what not to claim: https://docs.workser.ai/using/for-ai-agents"
+    ]
+  },
+  "search": {
+    "prompt": "Search, or ask how to do something in Workser"
+  },
+  "metadata": {
+    "timestamp": true
   }
 }

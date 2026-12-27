@@ -1,6 +1,7 @@
 ---
-title: "Logins: saved passwords, keys and notes"
-description: "Save a login once, choose which AI agents may use it, and see every place it is signed in. Values go in and never come back out; your AI agents type them by name."
+title: "How to give an AI agent a login without showing it the password"
+sidebarTitle: "Logins"
+description: "Save a login once in Workser, choose which AI agents may use it, and see where it is signed in. Values go in and never come back out; AI agents type them by name."
 keywords: ["Workser logins", "saved passwords AI agent", "credentials vault", "AI agent sign in"]
 ---
 
@@ -19,13 +20,12 @@ The same list opens as a workspace tab called **Credentials**: "Saved logins and
 - the connected app for it, if any,
 - and **Who may use it**.
 
-Tags on a row: **Password**, **2FA**, **Login** / **API key** / **Note**, **Scripts may read it**, and **Not in the cloud
-browser yet**. Last-used reads "Used today", "Used yesterday", "Used N days ago" or "Not used yet".
+Tags on a row: **Password**, **2FA**, **Login** / **API key** / **Note**, **Scripts may read it**. Last-used reads "Used today", "Used yesterday", "Used N days ago" or "Not used yet".
 
 A **Sign-ins checked after every task** block lists each computer with when it was last checked and **Check now** — which wakes
 a sleeping computer for a few seconds.
 
-## Save one
+## How do I save a login for an AI agent?
 
 **Add a login or key** opens **A login, key or note**:
 
@@ -53,10 +53,9 @@ Each site row lists its places:
 - **Signed in · password saved in the browser for …**
 - **Signed in · signed in**
 - **Signed in · signed in (not set up as a site)**
-- **signed in again by itself** (the cloud browser re-signs in)
 - **asks you when signed out**
 
-Actions are **Sign out** for one place, **Sign out everywhere**, and **Stop** for the cloud browser signing in automatically.
+Actions are **Sign out** for one place, **Sign out everywhere**.
 Signing out does not delete the vault entry; **Remove** does: "It leaves the vault, so no AI agent can use it again.
 Sign-ins already on a computer stay until you sign them out below."
 
@@ -79,8 +78,7 @@ then the project's.
 
 ## What is not here
 
-- **Passkeys are not saved in the vault.** A passkey appears only for approving money: card purchases and payments open the
-  card service's passkey page. The vault stores passwords, API keys, notes and a 2FA setup key.
+- **Passkeys are not saved in the vault.** The vault stores passwords, API keys, notes and a 2FA setup key.
 - **A login is not an account.** Workser stores the credential; the account, its plan and its recovery stay with the site.
 
 ## If something is wrong
@@ -91,11 +89,9 @@ then the project's.
 | "Sign in again" on a connector | The connector's own token expired | Reconnect it in **Connectors** |
 | The page says only an owner or admin can see logins | Your role, or the vault failed to load | Ask an owner or admin; **Try again** |
 | A saved login is gone after a reset | It was only signed in on the computer | Save it here first, then sign in |
-| "Not in the cloud browser yet" | The item predates the cloud browser | **Edit · Share** and save it once |
 
 ## Related
 
 - [The cloud computer](/using/computer): where the logins are typed
-- [Approvals](/using/approvals): the passkey for money, and "Save your sign-in"
-- [Connectors](/using/connectors): apps that sign in with OAuth or a key
-- [Logins and computers](/ai-workforce/logins-and-computers): the short guide
+- [Approvals](/using/approvals): the "Save your sign-in" card
+- [Connectors](/ai-workforce/connectors): apps that sign in with OAuth or a key

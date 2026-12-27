@@ -1,50 +1,86 @@
 ---
-title: "Connectors"
-description: "Connectors let Workser's AI agents work in the software you already use: hundreds of connectors such as Gmail, Slack, Shopify, HubSpot, Stripe and Google Sheets, plus any website on the shared cloud computer."
-keywords: ["AI agent connectors", "AI agent integrations", "AI agent Gmail", "AI agent Shopify"]
+title: "How to connect Gmail, Shopify, HubSpot and 1,800+ tools to AI agents"
+sidebarTitle: "Connectors"
+description: "Connect a tool to Workser once, choose which AI agents may use it, fix a sign-in that expired, and work in websites that have no connector."
+keywords: ["AI agent connectors", "connect Gmail to AI agent", "AI agent Shopify", "AI agent HubSpot", "AI agent Google Sheets", "AI agent integrations"]
 ---
 
-**Workser's AI agents use the software you already use.** They work through hundreds of connectors and in websites on the shared cloud computer. Browse every connector at [workser.ai/connectors](https://workser.ai/connectors).
+**Open Settings › Connectors, press Add a connector, find your tool and sign in to it.** You do this once for the project, then choose which AI agents may use it. Workser has 1,800+ connectors, including Gmail, Google Sheets, Slack, Shopify, HubSpot, Stripe and Notion. See them all at [workser.ai/connectors](https://workser.ai/connectors).
 
 <Columns cols={5}>
-  <img src="/images/workser-business/connections/gmail.png" alt="Gmail" />
-  <img src="/images/workser-business/connections/slack.png" alt="Slack" />
-  <img src="/images/workser-business/connections/notion.png" alt="Notion" />
-  <img src="/images/workser-business/connections/hubspot.png" alt="HubSpot" />
-  <img src="/images/workser-business/connections/google-drive.svg" alt="Google Drive" />
-  <img src="/images/workser-business/connections/stripe.png" alt="Stripe" />
-  <img src="/images/workser-business/connections/shopify.png" alt="Shopify" />
-  <img src="/images/workser-business/connections/outlook.png" alt="Outlook" />
-  <img src="/images/workser-business/connections/google_sheets.svg" alt="Google Sheets" />
-  <img src="/images/workser-business/connections/google_calendar.png" alt="Google Calendar" />
+  <img src="/images/workser-business/connections/gmail.png" alt="Gmail logo" />
+  <img src="/images/workser-business/connections/slack.png" alt="Slack logo" />
+  <img src="/images/workser-business/connections/notion.png" alt="Notion logo" />
+  <img src="/images/workser-business/connections/hubspot.png" alt="HubSpot logo" />
+  <img src="/images/workser-business/connections/google-drive.svg" alt="Google Drive logo" />
+  <img src="/images/workser-business/connections/stripe.png" alt="Stripe logo" />
+  <img src="/images/workser-business/connections/shopify.png" alt="Shopify logo" />
+  <img src="/images/workser-business/connections/outlook.png" alt="Outlook logo" />
+  <img src="/images/workser-business/connections/google_sheets.svg" alt="Google Sheets logo" />
+  <img src="/images/workser-business/connections/google_calendar.png" alt="Google Calendar logo" />
 </Columns>
 
-## Three ways an AI agent reaches your software
+## Connect a tool
+
+<Steps>
+  <Step title="Open Settings › Connectors">
+    You can also open **Connectors** from the message box or from one AI agent.
+  </Step>
+  <Step title="Press Add a connector and find your tool">
+    Search by name or pick a category.
+  </Step>
+  <Step title="Sign in">
+    The tool's own sign-in page opens in a new window. Workser never sees your password. Some tools ask for an API key instead.
+  </Step>
+  <Step title="Check it says connected">
+    Press **Done**, then try it: *"List my five newest unread emails."*
+  </Step>
+</Steps>
+
+If a task needs a tool you have not added, the AI agent asks you to connect it.
+
+## Which AI agents can use it?
+
+Open an AI agent, then **Manage › Connectors & skills**:
+
+- **All shared:** everything the project has connected.
+- **Only selected:** only what you tick.
+- **Isolated AI agent:** nothing shared; only what you give it there.
+
+Give an AI agent only the tools its work needs. For example, let your Bookkeeper use Stripe and leave it off for the rest.
+
+## What if my tool has no connector?
 
 | Way | Use it when |
 | --- | --- |
-| A connector | The software is in the catalog. You authorize it once and the AI agent uses its actions directly: fastest and most reliable. |
-| A website with no connector | The AI agent uses the shared cloud computer's browser. Save the [login](/ai-workforce/logins-and-computers#logins) once. |
-| The cloud computer | The task needs a desktop app or several apps at once. |
+| [A saved login](/using/logins) | The tool is a website. The AI agent signs in on the [cloud computer](/using/computer) |
+| [An MCP server](/using/mcp-servers) | The tool, or your own system, offers one. Only `https://` addresses are accepted |
+| A file | You only need the data once. Attach an export to your message |
 
-## Add a connector
+## Do projects share connectors?
 
-1. Open **Connectors** from the plug button in the chat box, from Settings, or from the **Connectors** tab on an AI agent.
-2. Choose the connector and sign in to it, or paste its API key if it uses one.
-3. Choose which AI agents may use it.
+**No. A connector belongs to the project where you added it**, so each client or brand stays apart. A few are marked **Shared by every project**; only an owner or admin can disconnect those.
 
-If a task needs a connector you haven't added yet, the AI agent asks you to add it.
+## Can something in a tool start work?
 
-Give an AI agent access only to the connectors a task needs.
+Yes. An [Automation](/ai-workforce/automations) can start on a connector event, such as a new order or a new form entry.
 
-## Connectors stay in their project
+## Are my accounts safe?
 
-A connector belongs to the project where you added it. AI agents in another project can't use it, so each client or brand you keep in its own project stays apart.
+Connection tokens and API keys are encrypted and never shown again after you save them. When you disconnect a tool, AI agents can no longer use it.
 
-## How credentials are protected
+## If something is wrong
 
-Connection tokens and API keys are encrypted at rest and never shown again once saved. Removing a connector stops every AI agent from using it from then on.
+| What you see | Why | What to do |
+| --- | --- | --- |
+| **Sign in again** | The tool ended the session | Press **Sign in again** |
+| **Turned off** | It is connected but not available to tasks | Turn it on |
+| **Needs setup** | Workser has no sign-in for that tool yet | Use its MCP server or a saved login |
+| A task says it cannot use a tool | That AI agent is on **Only selected** or **Isolated AI agent** | Change it in **Manage › Connectors & skills** |
+| **Disconnect** is refused | Every project shares it | Ask an owner or admin |
 
-## Automations from connector events
+## Related
 
-An [Automation](/ai-workforce/automations) can start when something happens in a connector, like a new order or a new form entry.
+- [Chat apps](/ai-workforce/chat-apps): answer customers on WhatsApp, Telegram and LINE
+- [Connectors in Workser Code](/code/connectors): use them in an app you build
+- [Approvals](/using/approvals): what an AI agent asks before it acts in a tool

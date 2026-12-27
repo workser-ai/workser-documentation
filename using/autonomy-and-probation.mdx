@@ -1,68 +1,48 @@
 ---
-title: "Autonomy and probation"
-description: "How far an AI agent goes on its own: the three levels, places versus kinds of work, probation and its review, and what always asks you first."
-keywords: ["AI agent autonomy", "AI probation", "auto approve AI agent", "AI agent permissions"]
+title: "How to set what an AI agent does on its own"
+sidebarTitle: "Autonomy and probation"
+description: "Choose for each kind of work whether a Workser AI agent asks first, sends and tells you, or acts without a note, and when to use probation for a new one."
+keywords: ["AI agent autonomy", "AI agent permissions", "AI agent probation", "auto approve AI agent"]
 ---
 
-**Autonomy is how far an AI agent goes without asking you.** It starts on probation, and after that you loosen it one kind
-of work at a time. Money, refunds, deleting, a first message to someone new and your Never rules always ask, whatever the
-setting says.
+**Open an AI agent, choose Autonomy, and set a level for each kind of work.** By default an AI agent sends ordinary messages and tells you after. You can make it ask first, or let it act without a note. Refunds, payments of $50 or more and your Never rules ask at every level.
 
 ## The three levels
 
-| Level | What it means |
-| --- | --- |
-| **Asks first** | Waits for your yes. |
-| **Sends and tells you** | Sends, then tells you in the recap. |
-| **Auto approve** | Sends without a note. |
+| Level | What happens | Good for |
+| --- | --- | --- |
+| **Asks first** | It prepares the step and waits for your yes | New work, important customers |
+| **Sends and tells you** | It does the step, then tells you. This is the default | Most work |
+| **Auto approve** | It does the step without a note | Work you no longer need to check |
 
-A **place** — its own email, your mailbox, a chat app — only ever gets **Asks first** or **Auto approve**. A **kind of work**
-— an Automation, or one of the three doors (answers customers in chat apps, messages in chat apps, emails it sends) — gets
-all three.
+An **account**, such as its own email, your mailbox or a chat app, has two choices: **Asks first** or **Auto approve**.
 
-## Where you set it
+## How do I change it?
 
-**Panel → Autonomy** (or Manage → Rules & alerts for the rest of it). The tab is only there for an AI agent hired with a
-staff record; an AI agent hired before probation existed follows your Rules & alerts, and its panel has no Autonomy tab.
+1. Open the AI agent from **Your AI team** in the sidebar.
+2. Press its name at the top of the chat, then choose **Autonomy**.
+3. Under **What it does on its own**, pick a level for each row.
 
-The tab has a probation card at the top, then **What \<name\> does on its own**: one row per real thing — its own email, mail
-from your Gmail or Outlook, replies in Telegram, the workspaces it uses, each of its Automations, and the send doors. Each
-row carries its level, and some are marked **Earned** or **Set at the review**.
+Only an owner or admin can let an AI agent do more without asking. Rules for the wider workspace are in [Approvals](/using/approvals).
 
-Only an owner or admin can loosen autonomy. Everyone else sees: "Only an owner or admin can let \<name\> act without asking.
-Ask one of them to change this."
+## Should I put a new AI agent on probation?
 
-## Probation
+**Probation makes a new AI agent ask first for its first 5, 8 or 12 tasks, then you decide.** It is off unless you turn it on. Use it when a new AI agent will write to customers.
 
-A new AI agent starts on probation: its first **8 Tasks** ask first, then you decide. You can choose 5, 8 or 12.
+To turn it on for everyone you hire next, open **Settings › How AI agents work** and set **New AI agents start on probation**.
 
-- While it runs: **"Probation: 4 of 8 tasks"**, with "You decide after task 8. Nothing changes until then."
-- At the end: **Pass**, **8 more tasks** or **End**. Passing lets it answer customers who write in and tell you after; other
-  check-ins stay until you change them. **End** asks again and stops it working on new Tasks.
-- After: **"Passed probation"** or **"Probation ended"**.
+While it runs, the AI agent's Autonomy tab counts the tasks, for example "Probation: 4 of 8 tasks". At the end you choose:
 
-**The project default** is in **Settings › How AI agents work → New AI agents start on probation** (5, 8, 12 or Off). It is
-counted in Tasks.
+- **Pass:** it answers customers who write in and tells you after.
+- **8 more tasks:** it keeps asking.
+- **End:** it stops working on new tasks.
 
-**At hire** you also choose how careful it is at first: **Careful** (asks before any message goes out), **Balanced**
-(recommended: its own accounts freely, asks before sending from your email and chat apps), or **Hands-off** (no probation;
-owner or admin only). The same line sits under all three: "Money, refunds, deleting and your never rules always ask."
+## If you do not see Autonomy
 
-## Practice before more freedom
-
-Before an AI agent gets more freedom in a kind of work, **Practice** asks it to redo past messages without sending anything,
-and shows each side by side: what you sent, what it would send now, and **Passed**, **Not yet** or **Stopped early**. The
-point is evidence, not a score.
-
-## What always asks
-
-- Money, refunds, deleting and card spending.
-- A first message to someone new, until you trust them.
-- Your **Never** rules, checked before every action.
-- Anything set to **Asks first**, including every place until you change it.
+The tab shows for AI agents you hired with a role. For others, use **Manage › Rules & alerts**.
 
 ## Related
 
-- [Approvals and Stuck](/ai-workforce/approvals-and-stuck): the asks themselves
-- [The AI agent panel](/using/agent-panel): where Autonomy sits
-- [AI models](/using/models): the other setting that changes how it works
+- [Approvals](/using/approvals): what always asks, and how to answer
+- [Company knowledge](/ai-workforce/company-knowledge): rules for every AI agent
+- [The AI agent panel](/using/agent-panel): everything one AI agent holds

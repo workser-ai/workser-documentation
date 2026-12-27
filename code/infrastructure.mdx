@@ -1,7 +1,11 @@
 ---
-title: "What every project gets"
-description: "Database, sign-in, files, web address, connectors and secrets — provisioned for you, ready for your agent to use."
+title: "App hosting, database and sign-in in Workser Code"
+sidebarTitle: "What every project gets"
+description: "Every Workser Code project gets a dedicated Postgres database, user sign-in, file storage, hosting, custom domains, connectors and secrets, set up for you."
+keywords: ["Workser Code infrastructure", "app hosting", "Postgres database", "app authentication", "custom domain", "file storage", "secrets"]
 ---
+
+**Every Workser Code project comes with the services an app needs to run: a dedicated Postgres database, sign-in for your app's users, file storage, hosting with a web address, custom domains, connectors and secrets.** Workser provisions them for you, so your AI agents can build on them right away and you need no separate hosting or database accounts.
 
 The hard part of turning an idea into working software usually isn't the code. It's everything the code needs in order to run: somewhere to keep data, a way for people to sign in, somewhere to put uploaded files, an address on the internet.
 
@@ -101,7 +105,7 @@ workser open                    # open the live app
 workser domain list             # custom domains on this project
 ```
 
-**Custom domains are included from Starter**: 3 on Starter and Team, unlimited on Pro. Purchase the domain separately and configure its DNS records. Attaching a domain alone does not finish DNS setup.
+**Custom domains are included on every plan**: 1 on Spark, 2 per project on Starter and Team. Buy the domain separately and configure its DNS records. Attaching a domain alone does not finish DNS setup.
 
 ```bash
 workser domain add app.example.com
@@ -176,14 +180,14 @@ An app built on Workser isn't integrating with a separate system — it's readin
 
 ## Capacity and cost
 
-Your plan includes database storage, file storage and monthly egress. App user authentication has no user cap on the published paid plans. Database and file allowances are pooled across your organization's projects.
+Each project with a live app gets a free hosting base every month: **0.5 GB database, 5 compute hours, 10 GB files, 2 GB transfer and 500 workflow runs**. Bases are pooled across your projects, and app user sign-in has no user limit on paid plans.
 
-Published overage rates are **$1.25/GB for database storage**, **$0.15/GB for files** and **$0.50/GB for egress**, where the corresponding usage meter is enabled. Read [Plans and cloud usage](/code/pricing) for the full comparison and account-specific billing caveats.
+Past the base, hosting goes on your monthly invoice, never your credits: **\$2 per GB a month for database storage**, **\$0.40 per database compute hour**, **\$0.10 per GB a month for files**, **\$0.60 per GB of transfer** and **\$1 per 1,000 workflow runs**. Read [Plans, credits and cloud usage](/code/pricing) for the full comparison.
 
 ## Next
 
 <CardGroup cols={2}>
-  <Card title="Preview & publish" icon="rocket" href="/code/preview-and-publish">
+  <Card title="Preview and publish" icon="rocket" href="/code/preview-and-publish">
     How changes get from your agent to your customers, and how to undo one.
   </Card>
   <Card title="The SDK" icon="code" href="/code/sdk">

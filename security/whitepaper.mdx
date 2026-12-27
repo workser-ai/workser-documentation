@@ -1,7 +1,11 @@
 ---
-title: "Security Whitepaper"
-description: "How Workser protects your data — encryption, access control, tenant isolation, and AI agent safety controls, stated plainly."
+title: "Workser security whitepaper: encryption, isolation, AI controls"
+sidebarTitle: "Security whitepaper"
+description: "How Workser protects your data: TLS in transit, AES-256-GCM for secrets, a dedicated database per paid project, per-task sandboxes, secret masking and approvals."
+keywords: ["Workser security whitepaper", "AI agent security", "data encryption", "tenant isolation", "sandbox isolation", "secret redaction"]
 ---
+
+**Workser encrypts all traffic with TLS, protects stored secrets with AES-256-GCM envelope encryption, gives every project on a paid plan its own database and file storage, runs AI agent code in per-task sandboxes, and masks secrets before any AI model sees them.** You own your data and AI output, and Workser does not train AI models on your content without your written consent.
 
 <Note>
 This page reflects our current implementation, stated honestly — including what's still in progress. For a signed copy, a full subprocessor list, or a DPA for your organization's security review, email [support@workser.ai](mailto:support@workser.ai).

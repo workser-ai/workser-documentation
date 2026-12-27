@@ -1,49 +1,84 @@
 ---
-title: "Install & Setup"
-description: "Install the Workser Code app on a Mac with Apple silicon and grant it the permissions it needs."
+title: "How to install Workser desktop on Mac or Windows"
+sidebarTitle: "Install and set up"
+description: "Download Workser for Mac (Apple silicon) or Windows (beta), sign in, connect your own AI agents and grant permissions. What to do if Windows shows a warning."
+keywords: ["install Workser", "Workser desktop", "Workser for Mac", "Workser for Windows", "download Workser", "AI agents on your computer"]
 ---
 
-## 1. Download and install
+**Download Workser from [workser.ai/desktop](https://workser.ai/desktop), install it, and sign in with the account you use on the web.** It runs on Macs with Apple silicon and on Windows (beta), and the app costs nothing. It is the same workspace as the web, and it can also use your own AI agents, such as Claude Code or Codex, for your own requests.
 
-Download Workser Code for Macs with Apple silicon from [workser.ai/code](https://workser.ai/code). The desktop app is free to download. Windows is on the waitlist.
+## Before you start
+
+| You need | Details |
+| --- | --- |
+| A computer | A Mac with Apple silicon, or a Windows PC (beta) |
+| A Workser account | The same account you use on the web; sign up during setup if you have none |
+| A plan | Not needed for your own AI agents. A plan adds more cloud work, Automations, chat apps and a choice of AI models; see [workser.ai/pricing](https://workser.ai/pricing) |
+| Your own AI agents (optional) | Claude Code, Codex or one of the [others you can connect](/workser-desktop/own-ai-agents#which-ai-agents-can-i-connect), installed and signed in by you |
+
+## How do I install Workser desktop?
+
+<Steps>
+  <Step title="Download the app">
+    Open [workser.ai/desktop](https://workser.ai/desktop) and choose the Mac or Windows download.
+
+    <Frame>
+      <video controls preload="metadata">
+        <source src="https://pub-12d6ab783e044f15b5bfe88d65562bee.r2.dev/orbit/how-tos/download.mp4" type="video/mp4" />
+      </video>
+    </Frame>
+  </Step>
+  <Step title="Install it">
+    On a Mac, open the download and move Workser to **Applications**. The Mac app is notarized by Apple.
+
+    On Windows, run the installer. While Microsoft's code-signing process is being completed, Windows shows "Windows protected your PC" once. Select **More info**, then **Run anyway**. The Windows app is built from the same source code as the Mac app.
+  </Step>
+  <Step title="Sign in">
+    Sign in with the account you use for Workser on the web. Your business, connectors and credits carry over.
+  </Step>
+  <Step title="Connect your own AI agents (optional)">
+    On **Connect your AI agents**, pick one you already use. Workser checks that it is installed and signed in, and can open a terminal for the agent's own sign-in. Then choose the **Default agent to work**. If you have none, choose **Use Workser's own agents**. See [Your own AI agents](/workser-desktop/own-ai-agents).
+  </Step>
+  <Step title="Give your first piece of work">
+    Ask for something in the chat, for example "Draft a week of social posts for my bakery". The AI agent works on your computer and the result comes back to the chat.
+  </Step>
+</Steps>
+
+**Result:** Workser is installed, signed in, and your AI agents can take work on your computer. Cloud work, Automations and customer chats keep running in Workser's cloud when your computer is closed.
+
+## Which permissions does Workser desktop ask for?
+
+Workser asks for a permission only when a feature needs it. On a Mac, the first time an AI agent takes a screenshot or controls the keyboard, macOS asks for **Screen Recording** and **Accessibility**. You can review and revoke both at any time in your system's privacy settings.
 
 <Frame>
-  <video controls preload="metadata">
-    <source src="https://pub-12d6ab783e044f15b5bfe88d65562bee.r2.dev/orbit/how-tos/download.mp4" type="video/mp4" />
-  </video>
-</Frame>
-
-## 2. Sign in
-
-Sign in with the same account you use for Workser on the web — your organization, connections, and credits carry over.
-
-## 3. Grant permissions for computer use
-
-If you plan to use the computer-use agent, macOS will prompt for **Screen Recording** and **Accessibility** permissions the first time you enable a capability that needs them (e.g. taking a screenshot, or controlling the keyboard). You can review and revoke these at any time in your OS's privacy settings.
-
-<Frame>
-  <img src="/images/workser-desktop/install-setup/notifications-bar.png" alt="Workser Desktop notifications bar" />
+  <img src="/images/workser-desktop/install-setup/notifications-bar.png" alt="Mac permission prompts for Workser in the notifications bar" />
 </Frame>
 
 <Note>
-Workser Desktop does not request webcam or microphone access unless you explicitly use a voice-interaction feature, and sensitive folders are blocked from agent access by default.
+Workser desktop does not request webcam or microphone access unless you use a voice feature, and sensitive folders are blocked from AI agent access by default.
 </Note>
 
-## 4. Set up the browser extension (optional)
+## Do I need the browser extension?
 
-Install the Workser Chrome extension if you want browser automation in addition to native computer control. It only communicates with your locally-running Workser Desktop app.
+No. The Workser Chrome extension is optional. Install it if you want AI agents to work in your own Chrome as well as control your computer. It talks only to the Workser app running on your computer.
 
-## 5. Connect Workser Code (optional)
+## Is Windows fully supported?
 
-Open Workser Code and choose Claude Code, Codex, Cursor Agent, GitHub Copilot or OpenCode, or select the built-in Workser Code agent. The connection flow checks installation and authentication and guides you through the provider's sign-in when needed. The built-in agent uses Workser credits for paid models. See [Connect your agent](/code/connect-your-agent).
+Windows is a beta. Most of Workser works as it does on a Mac, but some features may not work as well yet. If something does not, write to [support@workser.ai](mailto:support@workser.ai).
 
 ## Next steps
 
 <Columns cols={2}>
-  <Card title="Connect your agent" icon="plug" href="/code/connect-your-agent">
-    Bring Claude Code, Codex or another coding agent into Workser Code.
+  <Card title="Your own AI agents" icon="robot" href="/workser-desktop/own-ai-agents">
+    How Workser runs Claude Code, Codex and others within each provider's terms.
   </Card>
-  <Card title="Workser Code deep dive" icon="rocket" href="/code/overview">
-    Plan, build, test and maintain software with your AI tech team.
+  <Card title="Coding agent setup" icon="plug" href="/code/connect-your-agent">
+    Supported agents, sign-in and the built-in Workser Code agent.
+  </Card>
+  <Card title="Give your first task" icon="rocket" href="/ai-workforce/quickstart">
+    Hire AI agents and hand them real business work.
+  </Card>
+  <Card title="Desktop FAQ" icon="circle-question" href="/code/faq">
+    Cost, privacy, offline work and supported agents.
   </Card>
 </Columns>

@@ -1,24 +1,30 @@
 {/*
-  THE ONE PLAN TABLE (docs/plans/documentation/PLAN.md, Phase 0).
-  Source: web/workser-web/src/constants/pricing.ts (PLAN_LIMITS, PLAN_CREDITS, PAID_ONLY_LINE).
-  Change a price here and in plans-and-credits only if the constant changed; never type a number twice.
+  THE ONE PLAN TABLE. Reused on every page that compares plans.
+  Source: web/workser-web/src/constants/pricing.ts (FREE_CARD, FREE_START_CREDITS, PLAN_PRICES_USD, PLAN_CREDITS,
+  PLAN_LIMITS, pricingPlans, SOCIAL_ACCOUNTS_INCLUDED, WORK_EMAIL_ADD_ON, PHONE_ADD_ON) and
+  services/workser-core-api-service/src/modules/constants/plan-catalog.ts (people per plan, enforced by
+  modules/organization/seat-limit.pure.ts). Pro is hidden, so it is not listed.
+  Checked against the live code on 28 December 2026. Change a number here only when the constant changed.
 */}
 
-| | No plan | Starter | Pro | Team |
+| | Free | Spark | Starter | Team |
 | --- | --- | --- | --- | --- |
-| Price | **$0** | **$20** a month | **$100** a month | **$20** per person a month, 2 people minimum |
-| People | — | 1 | 1 | 2 or more |
-| Credits | None a month; credits you buy never expire | 2,000 a month | 10,500 a month | 2,200 a month per person, shared |
-| AI agents | Workser + 3 | Workser + 30 | Workser + 150 | Workser + 30 per person, shared |
-| Tasks at once | 3 | 5 | 10 | 5 per person, shared |
-| Automations | 3 | 10 | Unlimited | 10 per person |
-| Routines run as often as | Every 2 hours | Every hour | Every 15 minutes | Every hour |
-| Work email and phone number for an AI agent | No | Add-ons | 1 of each included, claimed in the AI agent's panel | Add-ons |
-| AI models | No premium models | Premium models, chosen per AI agent and chat | Premium models | Premium models |
-| Chat apps | Telegram, LINE, WhatsApp, Slack | Telegram, LINE, WhatsApp, Slack | Yes | Yes |
-| Card checkout | No | Yes | Yes | Yes |
-| Projects | 1, 1 app | 4, 10 apps each | 20, 20 apps each | 4, plus 1 per person |
-| Custom domains | None | 2 per project | Unlimited | 2 per project |
-| Backups | None | Daily | Daily, with 7-day point-in-time restore | Daily |
-| Extra credits you can buy | Any whole-dollar amount from $3 to $1,000 | Up to 25,000 a month | No limit | No limit |
-| Support | Community | Email and community | Priority | Email and community |
+| Price | **$0**, no card | **$10** a month | **$40** a month | **$20** per person a month, 3 people minimum |
+| People | 1 | 1 | Up to 2 | 3 or more |
+| Credits | 50, once | 600 a month | 3,500 a month | 6,600 a month shared with 3 people, each extra person adds 2,200 |
+| Workser built-in AI agents | Included | Included | Included | Included |
+| Your own AI agents | After you buy credits: 10 | 10 | 40 | 30 per person, shared |
+| AI models | One fast model | Standard models (up to $1.50 per 1M input tokens) | Every model, premium included | Every model, premium included |
+| Tasks at once | 3 | 3 | 8 | 5 per person, shared |
+| Cloud computers at once | 3 | 3 | 8 | 5 per person |
+| Automations | None | 3, each starting at most every hour | 200, each starting at most every 30 minutes | 10 per person, each starting at most every 30 minutes |
+| Chat apps (Telegram, LINE, WhatsApp) | No | Yes | Yes | Yes |
+| Work email | No | Add-on, $2 a month per inbox | 1 inbox included, then $2 a month each | Add-on, $2 a month per inbox |
+| Social accounts | No | $3 a month each | 1 included, then $3 a month each | $3 a month each |
+| Work phone (US and Canada) | No | Add-on, $5 a month per number | Add-on, $5 a month per number | Add-on, $5 a month per number |
+| Projects | 1, with 1 app | 2, 5 apps each | 4, 10 apps each | 4, plus 1 per person, 10 apps each |
+| Custom domains | None | 1 | 2 per project | 2 per project |
+| Backups | None | None | Daily | Daily |
+| Extra credits you can buy | Up to 5,000 a month | Up to 5,000 a month | Up to 25,000 a month | No limit |
+| Support | Community | Community | Priority | Email and community |
+| 7-day money-back guarantee | Not needed | Yes | Yes | Yes |

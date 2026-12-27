@@ -1,7 +1,11 @@
 ---
-title: "Enterprise Network & IT Requirements"
-description: "What your IT/security team needs to approve Workser on your network — stated honestly, including current gaps."
+title: "Workser enterprise network and IT requirements"
+sidebarTitle: "Enterprise network and IT"
+description: "What IT teams need to approve Workser: domains to allowlist, sign-in methods, and the current status of SSO, SCIM, static egress IPs, audit log export and BYOC."
+keywords: ["Workser IT requirements", "domains to allowlist", "Workser SSO", "SCIM", "egress IP", "enterprise network"]
 ---
+
+**To use Workser on a managed network, allowlist `workser.ai`, `api.workser.ai` and your Workser app subdomains.** Sign-in is email and password or Google. SAML/OIDC SSO, SCIM, static egress IPs and audit log export are on the roadmap; the table at the end shows each status.
 
 <Note>
 This is separate from our [Security Whitepaper](/security/whitepaper) (how we protect data) and [Compliance Status](/security/compliance-status) (certifications). This page answers the network/IT-approval questions specifically.
@@ -53,7 +57,7 @@ We don't yet have static outbound IP ranges to hand you for firewall allowlistin
 | SCIM provisioning | Not available — roadmap |
 | Audit log export | Not available — roadmap |
 | BYOC | Not available |
-| Public status page | Not yet set up |
+| Public status page | Available, self-reported, at [workser.ai/status](https://workser.ai/status) |
 
 <Card title="Talk to us about your requirements" icon="headset" href="mailto:support@workser.ai">
   If any of the above blocks your rollout, tell us — support@workser.ai.

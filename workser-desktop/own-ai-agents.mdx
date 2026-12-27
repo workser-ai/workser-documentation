@@ -1,0 +1,125 @@
+---
+title: "How to use Claude Code, Codex and other AI agents in Workser"
+sidebarTitle: "Your own AI agents"
+description: "Connect Claude Code, Codex, Grok Build, GitHub Copilot and 11 more AI agents to Workser desktop, set a main and backup, and see who can use them and what it costs."
+keywords: ["Claude Code in Workser", "Codex in Workser", "bring your own AI agent", "own AI agents", "provider terms", "Grok Build", "GitHub Copilot", "OpenCode"]
+---
+
+**In the Workser desktop app, connect an AI agent you already use, such as Claude Code or Codex, and it does the work you ask for on your own computer.** It uses your own sign-in and your own plan's limits. Workser charges nothing for its local work; the provider's charges still apply. It works only on your own requests: teammates' requests and Automations run on Workser credits.
+
+- **Your sign-in stays with your agent.** Workser never reads, stores or sends it anywhere.
+- **Your agent runs unchanged,** through the ways its maker supports for other tools.
+- **Only you give it work.** Your teammates, Automations and customers use Workser's own AI agents, on Workser credits, never your plan.
+- **Your plan's own limits and rules still apply,** exactly as when you use the agent directly.
+
+## Connect your AI agent
+
+<Steps>
+  <Step title="Open Settings › Your computer in the desktop app">
+    Under **Agent for this computer**, choose **Connect an agent**. The first time you open the app, the same step is called **Connect your AI agents**.
+  </Step>
+  <Step title="Install it and sign in, yourself">
+    Workser can open a terminal with the agent's own install and sign-in commands. The sign-in stays with the agent.
+  </Step>
+  <Step title="Choose the default for this computer">
+    **Default for every AI agent** uses one for all of them. **Manage for each AI agent** lets you set a **Main** and a **Backup** for each. The backup takes over when the main one is out of quota, at its limit or signed out.
+  </Step>
+  <Step title="Give a task">
+    The menu by the message box shows which agent, model and effort will do the work, and how much of your plan you have used. You can change it for one chat.
+  </Step>
+</Steps>
+
+## Which AI agents can I connect?
+
+| AI agent | Command | What you need |
+| --- | --- | --- |
+| Claude Code | `claude` | A Claude plan with Claude Code, or an API key |
+| Codex | `codex` | A ChatGPT plan with Codex, or an API key |
+| OpenCode | `opencode` | Your own model keys |
+| Grok Build (formerly Cursor) | `cursor-agent` | A Cursor plan |
+| Grok Build CLI | `grok` | SuperGrok or an xAI API key |
+| GitHub Copilot | `copilot` | A paid Copilot plan |
+| Antigravity | `agy` | A Google account or a Gemini API key |
+| Kimi Code | `kimi` | A Kimi plan |
+| Qwen Code | `qwen` | A Qwen plan or an API key |
+| Mistral Vibe | `vibe` | A Mistral account or an API key |
+| Cline | `cline` | A Cline account or your own provider key |
+| Kilo Code | `kilo` | A Kilo account or your own key |
+| goose | `goose` | Your own provider key |
+| Devin | `devin` | A Devin account |
+| Kiro (Mac only) | `kiro-cli` | A Kiro account |
+
+**Workser Code** is built into the app, needs no other account and uses Workser credits. Gemini CLI and Muse Code are not offered.
+
+## How does Workser run my own agent?
+
+<Steps>
+  <Step title="Ask for something in Workser">
+    Workser starts your agent on your computer with the same command you could type yourself.
+  </Step>
+  <Step title="Your agent works on your plan">
+    It uses its own sign-in and talks to its own maker. Workser's tools (your files, previews and business data) reach it through MCP, the standard add-on route these agents support.
+  </Step>
+  <Step title="The answer comes back to your Workser chat" />
+</Steps>
+
+To tell whether an agent is signed in, Workser only checks that its sign-in file is there. It never opens it.
+
+| Agent | How Workser starts it |
+| --- | --- |
+| Claude Code | `claude -p`, its headless mode |
+| Codex | `codex exec`, its non-interactive mode |
+| Antigravity | `agy acp`, over the Agent Client Protocol |
+| Grok Build CLI | `grok agent stdio`, over the Agent Client Protocol (`grok -p` on older versions) |
+| Grok Build (formerly Cursor) | `cursor-agent -p`, its headless mode |
+| GitHub Copilot | `copilot -p`, its headless mode |
+| OpenCode | `opencode run` |
+| The others | Over the Agent Client Protocol |
+
+## Who can give work to my own agents?
+
+Every provider allows one person per sign-in. So your own agents take only the work you ask for yourself, and everything else goes to Workser's own AI agents.
+
+| | Your own agents | Workser's AI agents |
+| --- | --- | --- |
+| Runs where | Only on your computer | Workser's cloud, or Workser's engine on your computer |
+| Uses whose AI | Your own plan or API key | Workser's own AI, paid with Workser credits |
+| Who can give it work | Only you, for things you ask yourself | You, your teammates, Automations, goals and customer chats |
+
+Your AI agent may pass your own request on to your agent. Work started by an Automation, a goal, an AI agent's own idea, a customer or another person never reaches it. When your computer is shared with your team, a teammate's request runs on Workser there, not on your plan.
+
+## What does each provider's terms say?
+
+- **Claude Code (Anthropic).** Anthropic's [legal and compliance page](https://code.claude.com/docs/en/legal-and-compliance) allows signing in to the unmodified Claude Code with your own Claude subscription, and doesn't let other apps offer a Claude.ai sign-in. Workser never offers one: you sign in to Claude Code yourself.
+- **Codex (OpenAI).** You sign in to Codex yourself, with ChatGPT or an API key ([how Codex sign-in works](https://learn.chatgpt.com/docs/auth)). OpenAI's terms don't let you make your account available to anyone else, and in Workser nobody else uses it.
+- **Antigravity (Google).** Google's [Antigravity terms](https://antigravity.google/terms/) permit running the unmodified Antigravity inside another app through the Agent Client Protocol, which is what Workser does. They don't allow using its sign-in in other software or sharing it, and Workser does neither.
+- **Grok Build CLI (xAI).** Grok's [own docs](https://docs.grok.com/build/cli/headless-scripting.md) describe the Agent Client Protocol for tool integration, signed in locally or with an API key. That is how Workser runs it. xAI's terms don't let you share your account, and Workser doesn't.
+- **GitHub Copilot and Grok Build (formerly Cursor).** Both allow one person per sign-in, and in Workser only you use yours.
+- **OpenCode.** Anthropic and Google don't allow their plan sign-ins inside other tools. So in OpenCode, Workser offers Claude and Gemini models only with an API key, never with a plan sign-in.
+
+## Could my account get banned?
+
+We built Workser so that using your agent through it is the same as using it yourself: your own agent, unchanged, signed in by you, used only by you. That is what each provider's terms allow.
+
+Each provider applies its own rules, and nobody but them can promise how. So here is what we do on our side:
+
+- Before every Workser for Mac and Windows release, we re-read these providers' terms. If the wording that allows this changes, the release stops.
+- If a provider changes its rules, we change Workser to match before we ship again.
+
+<Note>
+Your plan's usage limits and rules still apply, including what it allows for work. If you're unsure, your provider's plan page has the answer, or you can use an API key instead. For an AI agent not listed above, read its provider's own terms.
+</Note>
+
+## Does Workser charge for my own AI agents?
+
+No. Workser charges nothing for what your own AI agents do on your computer, for work too. They run on your own AI plans or API keys. Work that runs in Workser's cloud, and generation tools such as image, video and voice, use Workser credits. See [workser.ai/pricing](https://workser.ai/pricing).
+
+## Does my work leave my computer?
+
+Your files stay on your computer. Your own AI agents talk to their providers the way they always do. Workser's cloud gets a job only when you give it one.
+
+## Related
+
+- [Connect your agent](/code/connect-your-agent)
+- [Install and set up](/workser-desktop/install-setup)
+- The same page on our site: [workser.ai/desktop/own-ai-agents](https://workser.ai/desktop/own-ai-agents)

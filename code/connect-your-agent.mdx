@@ -1,20 +1,22 @@
 ---
-title: "Connect your agent"
-description: "Connect a supported coding agent, use Workser's built-in agent, and choose the models and tools behind your team."
+title: "Set up a coding agent for Workser Code: sign-in, model and roles"
+sidebarTitle: "Coding agent setup"
+description: "Check that Claude Code, Codex or another coding agent is ready for Workser Code, choose its model and effort, give agents to roles, and fix sign-in problems."
+keywords: ["coding agent setup", "Claude Code login", "Codex login", "Workser Code agent", "GitHub Copilot CLI"]
 ---
 
-Workser Code supports two ways to run coding work: **connect an agent you already use**, or choose the **built-in Workser Code agent**. Both work with the same project, team, preview and cloud services.
+**To build with your own coding agent, install its command-line tool, sign in to it yourself, then pick it in Workser desktop.** Or pick the built-in Workser Code agent, which needs no other account and uses Workser credits. Both work in the same project, with the same team, preview and cloud. All 15 agents you can connect are listed in [Your own AI agents](/workser-desktop/own-ai-agents#which-ai-agents-can-i-connect).
 
-## Supported agents
+## Common coding agents
 
 <Columns cols={3}>
   <img src="/images/workser-code/agents/claude.svg" alt="Claude Code" />
   <img src="/images/workser-code/agents/codex.png" alt="Codex" />
-  <img src="/images/workser-code/agents/opencode.png" alt="OpenCode" />
+  <img src="/images/workser-code/agents/opencode.png" alt="opencode" />
 </Columns>
 <Columns cols={3}>
   <img src="/images/workser-code/agents/workser-code.svg" alt="Workser Code" />
-  <img src="/images/workser-code/agents/cursor.svg" alt="Cursor Agent" />
+  <img src="/images/workser-code/agents/cursor.svg" alt="Grok Build, formerly Cursor" />
   <img src="/images/workser-code/agents/copilot.svg" alt="GitHub Copilot" />
 </Columns>
 
@@ -22,14 +24,20 @@ Workser Code supports two ways to run coding work: **connect an agent you alread
 | --- | --- | --- |
 | Claude Code | Installed CLI and a provider account with access | `claude` |
 | Codex | Installed CLI and a provider account with access | `codex` |
-| Cursor Agent | Cursor's CLI and access through your Cursor account | `cursor-agent` |
+| Grok Build (formerly Cursor) | Its CLI and a Cursor plan | `cursor-agent` |
 | GitHub Copilot | Copilot CLI and access allowed by your account or organization | `copilot` |
+| Antigravity | Antigravity's CLI, signed in with your Google account or a Gemini API key | `agy` |
+| Grok Build CLI | Its CLI, signed in with SuperGrok or an xAI API key | `grok` |
 | OpenCode | OpenCode and a configured model provider | `opencode` |
 | Workser Code | Your Workser account and credits for paid model usage | Bundled with the app |
 
 Provider eligibility, model availability and limits are set by that provider. A chat subscription does not automatically include every coding agent or model. Workser does not pool subscriptions across providers.
 
-Gemini CLI, Kimi Code, Grok Build and Muse Code are not currently offered in the supported-agent picker. Use an agent listed above.
+Gemini CLI and Muse Code are not offered.
+
+<Note>
+Workser runs your own agent unchanged, signed in by you, and only for things you ask yourself, so it stays within each provider's terms. See [Your own AI agents and provider terms](/workser-desktop/own-ai-agents).
+</Note>
 
 <Frame caption="Browse supported coding agents">
   <video controls muted playsInline preload="none" poster="/images/workser-code/demos/agent-overview-of-list.jpg" aria-label="Browse supported coding agents" style={{ width: "100%" }}>
@@ -38,7 +46,9 @@ Gemini CLI, Kimi Code, Grok Build and Muse Code are not currently offered in the
   </video>
 </Frame>
 
-## Connect a third-party agent
+## How do I connect my own agent?
+
+Install the agent's command-line tool and sign in to it yourself, then let Workser check it.
 
 <Steps>
   <Step title="Check installation">
@@ -63,11 +73,11 @@ cursor-agent login
 
 For GitHub Copilot, start `copilot` and use `/login` inside its interface. Installation and sign-in checks are separate; an installed but unauthenticated CLI cannot run a task yet.
 
-## Use the built-in Workser Code agent
+## How do I use the built-in Workser Code agent?
 
 Select **Workser Code** in the agent picker. Workser supplies access to its supported models, so there is no separate provider login to complete.
 
-Paid model usage draws from your organization's credit balance. Starter includes 2,000 credits a month and Pro 10,500, and you can buy more any time. There is no weekly free-agent allowance. See [Plans and credits](/code/pricing#workser-code-credits).
+Paid model usage draws from your business's credit balance. Spark includes 600 credits a month, Starter 3,500 and Team 6,600 shared with 3 people (each extra person adds 2,200), and you can buy more any time from $3 for 300 credits. See [Plans and credits](/code/pricing#workser-code-credits).
 
 ## Using a model you already pay for
 
@@ -75,9 +85,7 @@ Model usage is separate from the plan, so an agent you already subscribe to can 
 
 - An agent you already subscribe to uses that provider's allowance.
 - OpenCode can use a free model when one is available in your configured provider. Check the selected model and its limits before running.
-- The built-in Workser Code agent uses credits for paid models, including during the cloud trial.
-
-Workser's cloud trial does not guarantee free third-party inference or unlimited coding work.
+- The built-in Workser Code agent uses credits for paid models.
 
 ## Choose models and reasoning effort
 

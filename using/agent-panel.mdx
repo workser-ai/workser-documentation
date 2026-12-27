@@ -1,12 +1,13 @@
 ---
-title: "The AI agent panel: everything one AI agent holds"
-description: "Open one AI agent's panel in Chat: Profile, Today, Autonomy, Resources, Automations and Files, plus the 12-section Manage dialog and what appears only when the agent has it."
-keywords: ["Workser AI agent panel", "AI agent profile", "manage AI agent", "AI agent resources"]
+title: "How to change what an AI agent does, knows and can use"
+sidebarTitle: "The AI agent panel"
+description: "Edit a Workser AI agent's instructions, AI model and backup, connectors, skills, limits and rules, see what it is working on, or remove it."
+keywords: ["AI agent instructions", "set up an AI agent", "edit AI agent", "AI agent backup model", "manage AI agents"]
 ---
 
-**In a one-to-one chat with an AI agent, its name at the top of the chat opens a panel on the right with everything that AI
-agent holds.** The panel starts closed. Use the name pill (tooltip "About \<name\>") or the bot button beside it
-("About \<name\>: computer, resources, profile, automations and files").
+**Open the AI agent from Your AI team in the sidebar and press its name at the top of the chat.** A panel opens with its
+instructions, AI model, work today, autonomy, tools, Automations and files. For every setting in one place, open **Manage** from
+the panel or from **Settings › AI workforce**.
 
 There are two doors to the same AI agent:
 
@@ -14,26 +15,33 @@ There are two doors to the same AI agent:
 - **The Manage dialog** opens from the gear on the AI workforce page or a card, and from **Settings › AI workforce**. It is
   arranged for setting the AI agent up, in 12 sections.
 
-## The six tabs
+## Set who does the work, with a backup
+
+A new AI agent shows a card in its chat, **Set up \<name\>**. Under **Choose who does the work**, pick:
+
+- **In the cloud:** a **Main** AI model and a **Backup**, for web work, channels and Automations.
+- **On this computer** (desktop app only): a **Main** and a **Backup** from [your own AI agents](/workser-desktop/own-ai-agents), for
+  your own requests.
+
+The backup takes over by itself when the main one is out of quota, at its limit or signed out. Changes save as you pick. The same
+card links to **Instructions**, **Connectors and skills**, **Knowledge**, **Routines** and **Rules**.
+
+## The panel's tabs
 
 | Tab | What it shows |
 | --- | --- |
 | **Profile** | How it works: instructions preview, its model, skills, connectors, and a Memory row ("n facts · m to check"). |
 | **Today** | Its screen now, then **Now** (its state), **Recent** Tasks, **This week** (Tasks, credits, stuck) and **Results**. |
-| **Autonomy** | Probation and what it may do without asking. Shows only for an AI agent hired with a staff record. |
-| **Resources** | Its computer, browser and logins, phone, email, card, connectors, tools, chat apps and software. |
+| **Autonomy** | Probation and what it may do without asking. Shows for AI agents hired with a role. |
+| **Resources** | Its computer, logins, phone, email, connectors, tools, chat apps and software. |
 | **Automations** | Work it owns: on a schedule or when something happens, plus what it suggested. |
 | **Files** | Software it built and the Library, with **Open Library**. |
 
-**Why a tab may be missing.** Phone, Email, Cards, Browser, Setup and Connectors appear only when the AI agent actually holds
+**Why a tab may be missing.** Phone, Email, Setup and Connectors appear only when the AI agent actually holds
 that thing. Nothing is lost: **Resources** always lists every resource with its state ("Ready", "Not set up"), and what the
 AI agent lacks is offered on **Profile**.
 
-**Two shortcuts that go to Manage.** Tapping **Email** or **Phone** in the panel now opens the Manage dialog on **Identity**,
-because a work email and phone number are managed in one place. The panel's own Email and Phone views are no longer entered
-from here.
-
-## The Manage dialog's 12 sections
+## Everything in Manage
 
 | Section | What it controls |
 | --- | --- |
@@ -41,7 +49,7 @@ from here.
 | **Expert kit** | Everything that makes it good at its job here, what its role would add, and every change with Undo. |
 | **Profile** | Its name, label, description and how it looks. |
 | **Instructions & model** | How it works, the model it thinks with and what it can do. |
-| **Identity** | Its own work email, phone, saved logins and card. |
+| **Identity** | Its own work email, phone and saved logins. |
 | **Computers & browser** | Where it works: its computer, workspace and browser. |
 | **Connectors & skills** | The connectors, skills and plugins it may use. |
 | **Knowledge & files** | Price lists, policies, examples of good work: files, notes and links it reads. |
@@ -59,7 +67,7 @@ saved change applies it."
 
 ## An AI agent's state, in plain words
 
-**Today** and the sidebar use the same words everywhere: **Request** (it needs you), **Working**, **Waiting to start**,
+**Today** and the sidebar use the same words everywhere: **Request** (it is waiting for your answer), **Working**, **Waiting to start**,
 **Paused**, **Done**, **Stuck** and **Stopped**. "Ready" means free, never "done". Hovering an AI agent's name in the sidebar
 shows its last Task and up to four recent steps; a working one opens a small live card after a moment, never a second live
 connection.

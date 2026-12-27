@@ -1,20 +1,22 @@
 ---
-title: "Teach your agent"
-description: "How your AI agent learns that Workser exists — Skills, AGENTS.md, and the built-in help."
+title: "Teach your AI agent to use Workser: Skills and AGENTS.md"
+sidebarTitle: "Teach your agent"
+description: "How Claude Code, Codex and other AI agents learn to use Workser: the Workser Skill, AGENTS.md instructions and built-in help, set up for you by Workser desktop."
+keywords: ["Workser Skill", "AGENTS.md", "teach Claude Code", "Codex instructions", "AI agent skills"]
 ---
 
-An AI agent can only use a tool it knows about. Workser Code ships the instructions that teach yours.
+**Workser teaches your AI agent to use it through a Skill (for Claude Code) and an `AGENTS.md` section (for Codex, opencode and others), both installed for you by Workser desktop.** An AI agent can only use a tool it knows about; Workser Code ships the instructions that teach yours.
 
 Inside Workser Desktop this happens during onboarding — you don't have to do anything. This page is for running the CLI on its own, or for understanding what your agent has actually been told.
 
 ## Two formats, same content
 
 <CardGroup cols={2}>
-  <Card title="Skill" icon="wand-magic-sparkles">
+  <Card title="Skill" icon="wand-magic">
     For agents with native Skill support (Claude Code). Loaded on demand, so it costs nothing until it's relevant.
   </Card>
   <Card title="AGENTS.md" icon="file-lines">
-    The portable form, for every other agent — Codex, OpenCode and the rest. Merged into your project's `AGENTS.md`.
+    The portable form, for every other agent — Codex, opencode and the rest. Merged into your project's `AGENTS.md`.
   </Card>
 </CardGroup>
 
@@ -25,7 +27,7 @@ Workser Code drops the right one per agent. Installing them by hand:
 mkdir -p ~/.claude/skills/workser
 cp "$(npm root -g)/@workser/cli/skills/workser/SKILL.md" ~/.claude/skills/workser/
 
-# Codex / OpenCode / others — merge into the project's AGENTS.md
+# Codex / opencode / others — merge into the project's AGENTS.md
 cat "$(npm root -g)/@workser/cli/AGENTS.md" >> AGENTS.md
 ```
 

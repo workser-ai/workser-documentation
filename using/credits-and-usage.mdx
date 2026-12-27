@@ -1,6 +1,7 @@
 ---
-title: "Credits and usage: what was charged"
-description: "Read every credit charge in Workser, by Task or AI agent, understand what is charged as work runs, and add credits. Owners and admins only."
+title: "How to see what each task cost and add credits"
+sidebarTitle: "Credits and usage"
+description: "Workser charges credits as work runs; 100 credits = $1. See every charge by task or AI agent, live meters and estimates, the 10% pause, and how to add credits."
 keywords: ["Workser credits", "Workser usage", "what did my AI agent cost", "add credits", "AI agent billing"]
 ---
 
@@ -19,7 +20,7 @@ owners and admins can see credits and usage. Ask an admin for access."
 - **Recent top-ups:** credits you bought, newest first, each with its status: **Added**, **On its way**, **Refunded** or
   **Didn't go through**.
 
-The balance is split in two: **Plan credits** ("1,200 of 2,000", used first, and what is left expires when the plan renews)
+The balance is split in two: **Plan credits** ("1,200 of 3,500", used first, and what is left expires when the plan renews)
 and **Bought credits** ("Never expire. Used after your plan credits."). A negative balance reads "−1,137 credits" with how
 many more are needed to start work.
 
@@ -31,8 +32,6 @@ many more are needed to start work.
 | **Cloud computer and sandbox minutes** | When each piece finishes or fails, billed per second |
 | **Phone** | Calls and texts when each piece finishes or fails, at the provider's cost + 30% |
 | **Work email** | 200 emails a month per inbox are included; after that, 0.2 credits per email in either direction |
-| **Cloud browser** | Not sold today (postponed) |
-| **A card purchase** | The purchase goes on your card, not your credits. Workser's per-request fee for the card service is 0 today |
 
 **A Task that fails pays for what actually ran, no more**, and its credits are not given back. That is why a failed Task can
 still show a charge.
@@ -42,19 +41,21 @@ still show a charge.
 - **An estimate** appears on a start screen once enough similar Tasks have finished: "Estimate: 12–30 credits, from what this
   AI agent's last N jobs like this were charged."
 - **The live meter** is on the Task's own sheet: "14 credits so far", then "Charged 20 credits".
-- **A single paid Task pauses and asks** after it uses **10% of the month's credits** — Starter 200, Pro 1,050, Team 10% of
-  the team's shared credits (440 for two people). The pause is an ordinary approval card; with no answer in 4 hours the Task
+- **A single paid Task pauses and asks** after it uses **10% of the month's credits** — Spark 60, Starter 350, Team 10% of
+  the team's shared credits (660 for three people). The pause is an ordinary approval card; with no answer in 4 hours the Task
   stops.
 - **A Task with its own Credit limit per task** (Manage → Advanced) stops at that limit without asking.
 - **Under 10 credits, nothing new starts.** You see **"You're out of credits"** and **"Your AI agents have stopped."**, with
   **Add credits** and **Upgrade plan**. A Task already running stops.
 
 Nothing is billed past your credits: work stops until you add credits or change plan. The balance chip reads **Low** at 50
-credits or fewer, and Workser emails you at 50%, 80% and 100% of the month's credits, then again when work stops.
+credits or fewer (20 without a plan), and Workser emails you at 50%, 80% and 100% of the month's credits, then again when work stops.
 
 For accounting, the organization's Credits page can download every charge as a CSV or a PDF.
 
-## Add credits
+## How do I add credits?
+
+Open **Add credits**, choose an amount from $3 and pay. Bought credits never expire and are used after your plan credits.
 
 <Steps>
   <Step title="Open Add credits">
@@ -74,17 +75,16 @@ For accounting, the organization's Credits page can download every charge as a C
 
 Only owners and admins can buy credits; a member sees "Ask an owner or admin to add credits."
 
+### Can Workser top up by itself?
+
+**Yes.** On **Settings › Credits and usage**, turn on automatic top-ups and choose the level and the amount. When your
+credits fall below that level, the card on file is charged and the credits are added.
+
 If your balance is negative because work ran past the credits, the sheet says so and asks for at least the amount that covers
 the shortfall before work can start again.
-
-## Where the numbers come from
-
-Plan credits and limits come from `constants/pricing.ts`; the rate is 100 credits per dollar; top-ups are whole-dollar units
-of $1. The live plan values are at [workser.ai/pricing](https://workser.ai/pricing).
 
 ## Related
 
 - [Plans, credits and add-ons](/ai-workforce/plans-and-credits): what each plan includes
 - [Tasks and Requests](/using/tasks): the 10% pause and its card
-- [Cards and spending](/using/cards-and-agentcard): what is paid on your card instead
 - [Your plan and account](/ai-workforce/plan-and-account): invoices, cancelling, the guarantee

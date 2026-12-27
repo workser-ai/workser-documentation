@@ -1,0 +1,60 @@
+---
+title: "Connect your LINE Official Account"
+description: "Connect your LINE Official Account to Workser: turn on the Messaging API, copy the Channel secret and access token, and let AI agents answer customers."
+keywords: ["LINE OA AI agent", "LINE Official Account Messaging API", "LINE channel secret", "LINE channel access token", "connect LINE to AI agent"]
+---
+
+Workser needs two things from LINE to answer your customers on your LINE Official Account: a **Channel secret** and a **Channel access token**. Workser sets the webhook address for you. It takes about 5 minutes.
+
+<Note>
+  You need a LINE Official Account first. If you don't have one, create it for free in [LINE Official Account Manager](https://manager.line.biz/).
+</Note>
+
+<Steps>
+  <Step title="Turn on the Messaging API">
+    Open [LINE Official Account Manager](https://manager.line.biz/) and choose your account. Go to **Settings → Messaging API** and press **Enable Messaging API**. When LINE asks, choose a provider or create one (your business name is fine).
+
+    When it's on, the page shows **Status: Enabled** with your Channel ID and Channel secret.
+
+    <Frame caption="Settings → Messaging API in LINE Official Account Manager, after it's turned on.">
+      <img src="/images/line-oa/1-enable-messaging-api.png" alt="LINE Official Account Manager, Settings, Messaging API page showing Status Enabled, the Channel ID, the Channel secret and an empty Webhook URL" />
+    </Frame>
+
+    A new account has no Messaging API channel until you turn it on here, so start here, not in LINE Developers.
+  </Step>
+
+  <Step title="Copy the Channel secret">
+    On the same page, press **Copy** next to **Channel secret**. Leave **Webhook URL** empty: Workser fills it in when you connect.
+  </Step>
+
+  <Step title="Issue a Channel access token">
+    Press **LINE Developers Console** at the bottom of that page, or open [LINE Developers](https://developers.line.biz/console/). Open the channel with your account's name, then the **Messaging API** tab:
+
+    1. Under **Channel access token (long-lived)**, press **Issue** and copy the token.
+    2. Under **Webhook settings**, switch **Use webhook** on.
+  </Step>
+
+  <Step title="Turn off LINE's own auto-replies">
+    Back in LINE Official Account Manager, go to **Settings → Response settings** and turn off LINE's **greeting message** and **auto-response messages**. Otherwise customers get two answers: LINE's and your AI agent's.
+  </Step>
+
+  <Step title="Connect in Workser">
+    In Workser, open **Settings → Chat apps**, choose **LINE** and press **Connect**. Paste the **Channel secret** and the **Channel access token**, then press **Connect**.
+
+    Workser checks both with LINE and sets the webhook address. On the **Answers** tab, choose which AI agent answers. Then send your LINE account a message to try it.
+  </Step>
+</Steps>
+
+## If messages don't arrive
+
+In **Settings → Chat apps → LINE**, open the **Setup** tab and press **Check webhook**. It checks the webhook address and whether LINE can deliver to it, then says what to fix. The most common fix is switching **Use webhook** on in LINE Developers.
+
+<Warning>
+  Keep your Channel secret and Channel access token private, like a password. Paste them only into Workser. If one leaks, issue a new one in LINE Developers and connect again.
+</Warning>
+
+## Related
+
+- [WhatsApp, Telegram and LINE](/ai-workforce/chat-apps): what AI agents do in chat apps
+- [Automations](/ai-workforce/automations): start work when a customer messages
+- [Approvals](/using/approvals): when an AI agent asks before it replies

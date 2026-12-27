@@ -1,73 +1,69 @@
 ---
-title: "Chats: give work and follow it"
-description: "How to give a Task in Workser chat, choose whether Workser or one AI agent takes it, pick a model, watch the work, stop it, and find what it made."
-keywords: ["Workser chat", "give an AI agent a task", "Workser composer", "stop an AI task"]
+title: "How to give an AI agent a task in Workser"
+sidebarTitle: "Chats"
+description: "Give an AI agent a task in plain words, attach files, choose who does it and which AI model, follow each step, stop it, and check the result."
+keywords: ["give an AI agent a task", "how to brief an AI agent", "Workser chat", "stop an AI agent", "attach files AI agent"]
 ---
 
-**Chat is where you give work in plain words.** Type in the box at the bottom ("Give your team a task, or ask anything"), and
-Workser picks the right AI agent — or you pick one yourself, and the box says "Message \<name\>". A Task starts when you press
-Send, and the chat shows what the AI agent is doing until it is Done.
+**Type what you want in the message box and press Send.** Workser does it or passes it to the right AI agent. To choose yourself, open that AI agent from **Your AI team** in the sidebar and write to it. You can follow every step, stop at any time, and ask for changes in the same chat until the result is right.
 
-## Send a Task
+## Give a task
 
 <Steps>
-  <Step title="Say what you want, as you would to a new hire">
-    "Match last month's payments to our invoices", "Draft replies to this week's reviews for my OK", "Turn this sheet into a
-    short report".
-  </Step>
-  <Step title="Choose who takes it (optional)">
-    Leave it on Workser and the hint applies: **"The right AI agent picks it up"**. Or name one AI agent and the box becomes
-    **Message \<name\>**.
+  <Step title="Say what you want, what to use, and what good looks like">
+    *"Match last month's payments to our invoices. Use the attached sheet. List anything that does not match, with the amount."*
   </Step>
   <Step title="Add what it needs">
-    Attach up to 10 files, or type **@** to add a tab, app, AI agent, computer, file, connector, record or earlier chat. The
-    model chip above the box picks the model. See [AI models](/using/models).
+    Attach up to **20 files** per message, up to 100 MB each. Type **@** to point at an AI agent, person, file, record, connector, computer or earlier chat.
   </Step>
-  <Step title="Send">
-    The Task is charged in credits as it runs. A start screen shows an estimate when enough similar Tasks have finished, and
-    the Task's own sheet shows the credits used so far.
+  <Step title="Choose the AI model (optional)">
+    Leave it on **Auto**, or pick one from the menu by the message box. Choosing needs a paid plan. See [AI models](/using/models).
+  </Step>
+  <Step title="Press Send">
+    The task starts. Its credits are counted as it runs.
   </Step>
 </Steps>
 
-While it runs, the send button becomes **Stop** when the box is empty. It asks "Stop this task? What it has done so far is
-kept." — **Stop task** or **Keep going**. Work already done stays.
+## Follow the work, or stop it
 
-## While it runs
+- **The line above the message box** says who is working. Press it to see the steps and the screen; press again to hide them.
+- **Open task** shows the whole task: steps, questions, result and credits.
+- **Stop** is inside the steps panel. It asks before stopping, and what is done so far is kept.
+- **Add something while it works.** Send another message; you do not have to wait.
+- **Close the window.** Cloud work continues. The result is there when you come back.
 
-- **A live line** under the AI agent's name says **Working**, **Starting · …** or **Request · …** with the Task's title.
-- **Every step** appears in the chat as it happens, with what it used and, when a step fails, what it said.
-- **The AI agent's screen** is one click away: open its panel → **Today**, or the Task's **Watch** view.
-- **It asks when it is risky.** The ask is docked above the message box; the Task waits. See [Tasks](/using/tasks).
-- **Credits used so far** are on the Task's own sheet (the credit meter), not in the chat header.
+If the AI agent has a question, a card appears in the chat. The same request is in [Notifications](/using/notifications).
 
-## One Task, one chat, many chats
+## Check the result
 
-The chats list keeps every conversation. **Search chats**, or use the jump strip at the top of a chat to go back to an
-earlier one. A chat remembers the workspace tabs you opened in it, so returning to it returns to that work.
+When the task says **Done**, press the card to open what it made: a document, sheet, deck, picture, page or app. To change it, reply in the same chat, for example *"Shorter, and in our tone."* It keeps everything said so far.
 
-Tasks at once by plan: Starter 5, Pro 10, Team 5 per person, and 3 without a plan. When the plan or the computer is busy, the Task says **Waiting
-for a computer** or **Starting soon (2 in line)** and begins on its own; it is queued, not refused.
+## Who can see my chat?
 
-## When it ends
+| Where you write | Who sees it |
+| --- | --- |
+| A private chat | Only you. Your team can see that a task ran and its credits, not the words |
+| A private channel | The people in it |
+| A public channel | Everyone in the workspace |
 
-A finished Task is checked against what you asked before it says **Done**. You see:
+To bring others in, open **···** and choose **Convert to Channel**, or start in a [channel](/using/channels-and-threads).
 
-- **Its answer** in the chat.
-- **What it made**: a result card (documents, sheets, slides, images, pages), each opening in its own tab.
-- **What it changed**, if it changed an app: a **Changes** tab with a diff and Preview, Publish or Undo.
-- **What it wants next**, when the AI agent suggests a follow-up Task. You start it or dismiss it.
+## How many tasks can run at once?
 
-If it cannot finish, it says **Stuck** and what it needs. The ask waits in [Requests](/using/tasks).
+Free and Spark run 3, Starter runs 8, and Team runs 5 per person, shared. Extra tasks wait in line and start by themselves. See [Many jobs at once](/ai-workforce/many-jobs-at-once).
 
-## What a chat is not
+## If something is wrong
 
-- It is not a general chatbot: the AI agent has your business's rules, logins and files, and it works in your apps.
-- It is not a queue of prompts: **Send** starts a Task with a start, steps, a result and a cost.
-- It is not private from your team: people in the business see the same projects and Tasks, according to their role. See
-  [Settings](/using/settings) for who can change what.
+| What you see | What to do |
+| --- | --- |
+| **Request** | Answer the card above the message box |
+| **Stuck** | Read what it needs, then reply with what to do next. Your reply starts a new task with the same context |
+| **Waiting for a computer** or **Starting soon** | Nothing. It starts when a place is free |
+| It worked on the wrong thing | **Stop** it, then say what you meant and attach an example |
+| "You're out of credits" | [Add credits](/using/credits-and-usage) or change plan |
 
 ## Related
 
-- [Tasks and Requests](/using/tasks): what happens while it runs
-- [The AI agent panel](/using/agent-panel): the AI agent's screen, memory and rules
-- [Automations](/ai-workforce/automations): work that starts without a chat
+- [Tasks and Requests](/using/tasks): every state and what it means
+- [Documents](/using/documents): find a file a task made
+- [Automations](/ai-workforce/automations): repeat a task without asking

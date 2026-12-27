@@ -1,9 +1,11 @@
 ---
-title: "Security & approvals"
-description: "Understand model routing, project data, role permissions and the decisions that require your approval."
+title: "What Workser Code asks before doing, and where your code goes"
+sidebarTitle: "Security and approvals"
+description: "Where Workser Code data goes, what stays on your computer, which actions only you can take, and the payments and deletions that wait for your approval."
+keywords: ["Workser Code security", "AI agent approvals", "owner-only actions", "data privacy", "live payments approval"]
 ---
 
-Workser Code coordinates agents that can read files, run commands and call services. Review the tools and account access you give them, and inspect the available evidence before a production release.
+**In Workser Code, live payments and deleting a database or file storage always wait for your approval. An AI agent can publish an app once its preview works, and tells you.** Some actions, such as creating a project or deleting an environment variable, only you can take. Workser Code coordinates agents that can read files, run commands and call services. Review the tools and account access you give them, and check the result in the preview.
 
 ## What stays local, what goes to the cloud
 
@@ -32,16 +34,17 @@ Routine work and approval prompts depend on the agent's permissions, the run's a
 
 The following protected desktop operations require an explicit decision and cannot be granted by the general autonomy setting:
 
-- Production deployment.
 - Live payment operations.
 - Project database deletion.
 - Neon bucket deletion.
+
+Publishing is not on this list: an AI agent puts an app live once its preview works, tells you, and goes back to the version before if the live app breaks. To keep that decision for yourself, say so in the task or write it as a rule in [Company knowledge](/ai-workforce/company-knowledge). A production deploy you start by hand in a terminal still asks for confirmation in the desktop app.
 
 Pressing the desktop button that starts one specific operation can supply that approval; the same decision does not need a second identical prompt. It does not authorize unrelated future operations.
 
 Other gated actions include revealing secrets, rotating credentials, changing domains, destructive queries and installing skills. Read the displayed action, resource and destination before approving. A denied or timed-out request must not be bypassed.
 
-This short recording shows the release decision in the workspace.
+This short recording shows how to put an app live yourself.
 
 <Frame caption="Review the Make it live prompt">
   <video controls muted playsInline preload="none" poster="/images/workser-code/demos/apps-make-it-live.jpg" aria-label="Review the Make it live prompt" style={{ width: "100%" }}>

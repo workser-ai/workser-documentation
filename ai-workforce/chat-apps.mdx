@@ -1,27 +1,38 @@
 ---
-title: "WhatsApp, Telegram and LINE"
-description: "Talk to your Workser AI agents from your phone: send tasks from WhatsApp, Telegram or LINE, get results back there, and let AI agents answer your customers there in seconds."
+title: "How to connect AI agents to WhatsApp, Telegram and LINE"
+sidebarTitle: "WhatsApp, Telegram and LINE"
+description: "Let AI agents answer your customers on WhatsApp, Telegram and LINE, and send tasks to them from your own Telegram or LINE. Setup steps and what each app needs."
 keywords: ["AI agent WhatsApp", "AI agent Telegram", "AI agent LINE", "LINE OA AI agent", "AI customer support chat app", "text my AI agent"]
 ---
 
-**Send tasks to your AI workforce from the chat app you already use, and results come back there.** AI agents text you when a task is done or stuck, and you answer their questions in the same chat. Chat apps work on every plan, and without a plan too: replies are paid in credits, like any other work.
+**To let AI agents answer customers, open Settings › Chat apps, choose WhatsApp, Telegram or LINE, and press Connect.** To send tasks from your own phone, link your Telegram or LINE in Settings › Your account. AI agents answer in chat apps on every paid plan; replies use credits, like any other work.
 
-## Link a chat app
+## How do I send tasks from my phone?
 
-1. In Workser, choose to link a chat app: WhatsApp, Telegram or LINE.
-2. Workser shows a one-time code. Open the chat app and send it.
+**Link your own Telegram or LINE in Settings › Your account**, then give tasks and answer your AI agents from there.
+
+1. In Workser, open **Settings → Your account**. Under **Talk to Workser from your phone**, choose Telegram or LINE.
+2. Workser shows a one-time code and the Workser account to send it to. Open the chat app and send the code.
 3. Come back to Workser: the chat app shows as linked.
 
 The link is yours, across your projects. Unlink it any time from the same place.
 
-## What you can do from a chat app
+## What can I do from a chat app?
 
 - Send a new task in plain words.
 - Answer an AI agent's question, or say yes or no to a risky step.
 - Get a message when a task is done or stuck, and a short end-of-day message.
 
-## Customers in chat apps
+## Can AI agents answer my customers on WhatsApp, Telegram and LINE?
 
-An [Automation](/ai-workforce/automations) can start when someone messages in a chat app, so an AI agent can answer customers there too. Replies follow the same [approval rules](/ai-workforce/approvals-and-stuck).
+**Yes.** Your AI agents can answer your customers on your business's own Telegram bot, LINE Official Account or WhatsApp number. Connect each one once in **Settings → Chat apps**: choose the app, press **Connect**, paste what it asks for and press **Connect** again. Then, on the **Answers** tab, choose which AI agent answers.
+
+- **LINE:** a Channel secret and a Channel access token. See [Connect your LINE Official Account](/ai-workforce/line-official-account).
+- **WhatsApp:** your Meta app ID and app secret, an access token, the phone number ID and the WhatsApp Business Account ID. See [Get your WhatsApp access token](/ai-workforce/whatsapp-meta-access-key).
+- **Telegram:** the token of the bot you make with BotFather.
+
+The **Setup** tab of each chat app has a checklist and **Check webhook**, which says what to fix when messages don't arrive.
+
+An [Automation](/ai-workforce/automations) can start when someone messages in a chat app. Replies follow the same [approval rules](/using/approvals).
 
 Each customer's messages start their own job as soon as they pause, even while the same AI agent is busy on the cloud computer, so customers are not kept waiting. If everything your plan runs at once is busy, the customer gets one short message that their request is being handled, and their job goes ahead of automations in the line. See [Many jobs at once](/ai-workforce/many-jobs-at-once).

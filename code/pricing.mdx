@@ -1,35 +1,42 @@
 ---
-title: "Plans, credits & cloud usage"
-description: "How Workser Code is paid for: it is included in every Workser plan (Starter $20, Pro $100, Team $20 per person), with a free hosting base for each project with a live app and hosting past it on your monthly invoice."
-keywords: ["Workser Code pricing", "AI app builder pricing", "app hosting pricing"]
+title: "Workser Code pricing: plans, credits and app hosting"
+sidebarTitle: "Plans, credits and cloud usage"
+description: "Workser Code is in every Workser plan, from $10 a month. Each app project gets a free hosting base every month; more goes on your invoice. See what each part costs."
+keywords: ["Workser Code pricing", "Workser pricing", "AI app builder pricing", "app hosting pricing", "Workser credits"]
 ---
 
-**Workser Code is included in every Workser plan.** One plan covers your AI workforce, Workser Code and the hosting your apps run on. The full plan comparison, add-ons and charging rules are in [Plans, credits and add-ons](/ai-workforce/plans-and-credits); this page covers what is specific to building and hosting apps.
+**Workser Code is included in every Workser plan, and the Workser desktop app is free with your own AI agents.** Plans are Spark at $10 a month, Starter at $40 a month and Team at $20 per person a month. Each project with a live app gets a free hosting base every month; hosting past it goes on your monthly invoice, never your credits.
+
+One plan covers your AI workforce, Workser Code and the hosting your apps run on. The full plan comparison, add-ons and charging rules are in [Plans, credits and add-ons](/ai-workforce/plans-and-credits) and at [workser.ai/pricing](https://workser.ai/pricing); this page covers building and hosting apps.
 
 ## Compare plans
 
-| | Starter | Pro | Team |
+| | Spark | Starter | Team |
 | --- | --- | --- | --- |
-| Price | $20 a month | $100 a month | $20 per person a month, 2 people minimum |
-| Credits | 2,000 a month | 10,500 a month | 2,200 a month per person, shared |
+| Price | $10 a month | $40 a month | $20 per person a month, 3 people minimum |
+| Credits | 600 a month | 3,500 a month | 6,600 a month shared with 3 people, each extra person adds 2,200 |
 | Workser Code | Build and ship apps | Build and ship apps | Build and ship apps |
-| Projects | 4, 10 apps each | 20, 20 apps each | 4, plus 1 per person, 10 apps each |
-| Free hosting base | 1 app project | 3 app projects | 1 app project for the team |
-| Custom domains | 2 per project | Unlimited | 2 per project |
-| Backups | Daily | Daily, with 7-day point-in-time restore | Daily |
+| AI models | Standard models | Premium models too | Premium models too |
+| People | 1 | Up to 2 | 3 or more |
+| Projects | 2, 5 apps each | 4, 10 apps each | 4, plus 1 per person, 10 apps each |
+| Free hosting base | 1 app project | 1 app project | 1 app project for the team |
+| Custom domains | 1 | 2 per project | 2 per project |
+| Backups | — | Daily | Daily |
 | App user sign-in | No user limit | No user limit | No user limit |
 
-Every paid project has its own dedicated Postgres database. Multiple apps in a project share that database and its file storage. Need more projects? Add them for $3 a month each; each extra project adds one more free hosting base. Domain registration is bought separately, and you configure the domain's DNS records.
+Every paid project has its own dedicated Postgres database. Several apps in a project share that database and its file storage. Need more projects? Add them for $3 a month each; each extra project adds one more free hosting base. You buy a domain name separately and set up its DNS records.
 
-Every plan is paid; there is no free plan. Paid plans have a 7-day money-back guarantee: your plan price back, minus credits you used.
+Every plan has a 7-day money-back guarantee: your plan price back, minus credits you used.
 
-**Spark** ($10 a month, 800 credits) is sold only in the desktop app, and current Spark customers keep it.
+**No plan yet?** Your first workspace gets 50 credits once, with no card, and one app with hosting, a database and sign-in. On [Workser desktop](/workser-desktop/install-setup) you can also build with your own AI agents; Workser charges nothing for their local work.
 
 **Enterprise** has custom pricing, capacity and credit terms. [Talk to us](https://workser.ai/contact).
 
-## Hosting past the free base
+## What does the free hosting base include?
 
-Each project with a live app gets a free hosting base every month: **0.5 GB database, 5 compute hours, 10 GB files, 2 GB transfer and 500 workflow runs**, up to your plan's number of bases (Starter 1, Pro 3, Team 1) plus one for each extra project you buy. The bases are added together, so three app projects on Pro share 1.5 GB of database, 15 compute hours, 30 GB of files, 6 GB of transfer and 1,500 workflow runs. Every paid plan gets at least one base, even before an app goes live.
+Each project with a live app gets a free hosting base every month: **0.5 GB database, 5 compute hours, 10 GB files, 2 GB transfer and 500 workflow runs**, up to your plan's number of bases plus one for each extra project you buy. The bases are added together, so two app projects share 1 GB of database, 10 compute hours, 20 GB of files, 4 GB of transfer and 1,000 workflow runs. Every paid plan gets at least one base, even before an app goes live.
+
+## Cloud overage
 
 Past the free base, hosting goes on your plan's monthly invoice, never your credits, so your credits stay for your AI agents:
 
@@ -41,26 +48,26 @@ Past the free base, hosting goes on your plan's monthly invoice, never your cred
 | Data transfer (egress) | $0.60 per GB |
 | Workflow runs | $1 per 1,000 runs |
 
-For example, 10 GB of transfer past the free base is $6 on your next invoice. If hosting passes $20 in a month on Starter, $100 on Pro or $20 per person on Team, we email the owners; your apps keep running.
+For example, 10 GB of transfer past the free base is $6 on your next invoice. When hosting passes your plan's monthly cap, we email the owners; your apps keep running.
 
 Project, app and domain limits need a plan upgrade or extra projects rather than credits.
 
 ## Workser Code credits
 
-### Connected coding agents
+### Your own AI agents
 
-Claude Code, Codex, Cursor Agent, GitHub Copilot and OpenCode use the account configured in their own CLI. Those model calls do **not** spend Workser credits. Their provider can still charge you or apply subscription limits.
+Claude Code, Codex, OpenCode, Grok Build, GitHub Copilot, Antigravity and the [other supported AI agents](/workser-desktop/own-ai-agents) use the account signed in to their own command-line tool. Their model calls do **not** spend Workser credits, and Workser charges no fee for their local work. Their provider can still charge you or apply its own limits.
 
 ### The built-in Workser Code agent
 
-You do not need a separate AI subscription to use the built-in agent. Its model usage is paid from your organization's credits:
+You do not need a separate AI subscription to use the built-in agent. Its model usage is paid from your business's credits:
 
 - Each model call is charged the moment it finishes, in the units the provider returns.
-- A live meter shows the credits a task uses as it runs.
-- A task that fails pays for what actually ran.
-- Plan credits refresh every month and unused ones expire. Credits you buy never expire: 1,000 for $10.
+- A live meter shows the credits a job uses as it runs.
+- A job that fails pays for what actually ran.
+- 100 credits = $1. Plan credits refresh every month and unused ones expire. Credits you buy never expire, from 300 for $3.
 
-Every plan can choose premium AI models.
+Spark chooses among standard AI models; Starter and Team can also choose premium models.
 
 ## Agent Cloud (Beta) and other hosted AI
 

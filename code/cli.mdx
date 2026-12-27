@@ -1,6 +1,8 @@
 ---
-title: "The workser CLI"
-description: "The command-line surface your AI agent uses to provision, ship and operate your app — and that you can run yourself."
+title: "The workser CLI: provision, deploy and operate your app"
+sidebarTitle: "The workser CLI"
+description: "The workser command line lets AI agents and you provision a database, set environment variables, deploy, read logs and manage domains for a Workser Code project."
+keywords: ["workser CLI", "Workser command line", "deploy app CLI", "Workser Code CLI", "AI agent DevOps"]
 ---
 
 `workser` is the command line at the centre of Workser Code. It's what your AI agent runs — through its own shell — to act as your DevOps engineer: provision a database, set an environment variable, deploy, read logs.
@@ -201,7 +203,7 @@ Every command supports `--json` and returns a **single stable line**:
     ```
   </Accordion>
 
-  <Accordion title="Agents, deliverables & extras" icon="sparkles">
+  <Accordion title="Agents, deliverables & extras" icon="puzzle-piece">
     ```bash
     workser agent list | run <role> "<task>" | spawn <agent> "<task>" | main
     workser artifact add <path|--url> [--kind k] [-d text] | artifact run
