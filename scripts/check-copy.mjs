@@ -31,7 +31,8 @@ const BANNED = [
   // Plans, from web/workser-web/src/constants/pricing.ts and core plan-catalog.ts
   [/\bno free plan\b|\bno free credits\b|\bplans are paid only\b/i, "a first workspace starts with 50 free credits, once"],
   [/\b2 people minimum\b/i, "Team starts at 3 people"],
-  [/\b440\b[^|\n]*two people|2,200 credits per person/i, "Team shares 6,600 credits with 3 people, 2,200 for each extra person"],
+  [/\b440\b[^|\n]*two people|credits per person/i, "Team shares 1,800 credits with 3 people, 600 for each extra person"],
+  [/Team[^|\n]{0,24}\$20 per person|\b6,600\b/i, "Team is $10 per person a month: 1,800 shared credits with 3 people (28 Dec 2026)"],
   [/\bpriced for one person\b/i, "Starter includes up to 2 people"],
   [/chat apps work on every plan|LINE, on every plan/i, "AI agents answer in chat apps on paid plans"],
   [/\bcost \+ 20%/i, "phone calls and texts are cost + 30%"],
